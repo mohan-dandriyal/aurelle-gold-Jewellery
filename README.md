@@ -6,7 +6,7 @@ It is an enquiry-based showcase, not a shop: there is no cart, checkout, login o
 
 > **Images:** the WebP files in `public/images` are **interim art plates** (stylised vector renders), not photographs. Each one has a photo prompt in [`IMAGE_MANIFEST.md`](IMAGE_MANIFEST.md). Replace the files in place (same path and size) when real photography is ready.
 >
-> **Contact details are demo values.** Edit `common.contact` in `src/data/template.json` before launch.
+> **Contact details are demo values.** Edit `common.contact` in `data/template.json` before launch.
 
 ---
 
@@ -67,30 +67,28 @@ Requires Node.js 20.19+ or 22.13+.
 │   │   └── bridal/ engagement/ traditional/ contemporary/ signature/
 │   │       craftsmanship/ gallery/ contact/ care/
 │   ├── logos/               # aurelle-logo.webp / .png (transparent, cleaned)
-│   ├── fonts/               # (fonts are self-hosted by next/font)
-│   └── main logo/logo.png   # original logo source
+│   └── fonts/               # font notes
 ├── scripts/
 │   ├── generate-images.mjs  # interim art-plate renderer (reads the manifest)
 │   ├── verify-images.mjs    # checks JSON ↔ files ↔ dimensions
 │   └── clean-logo.mjs       # removes the logo's red fringe, exports logo + favicons
-├── src/
-│   ├── app/                 # App Router routes, layout, sitemap.ts, robots.ts, icons
-│   ├── components/
-│   │   ├── animations/      # Motion-only: AnimatedSection, RevealHeading, ImageReveal, Parallax, Stagger, MotionProvider
-│   │   ├── common/          # Container, SectionHeader, Breadcrumb, FAQAccordion, InquiryButton, WhatsAppButton, ScrollToTop…
-│   │   ├── jewellery/       # JewelleryCard, JewelleryGrid, CollectionCard, CollectionFilter, ImageGallery, ImageLightbox, ProductImageGallery, ProductSlider
-│   │   ├── layout/          # Header, MegaMenu, MobileMenu, SearchOverlay, Footer, Logo
-│   │   └── sections/        # HeroSlider, InnerPageHero, CategoryGrid, … PageRenderer
-│   ├── data/template.json   # ALL site content
-│   ├── hooks/               # useLockBodyScroll, useEscapeKey, useScrolled
-│   ├── lib/                 # data accessors, SEO helpers, utils
-│   ├── styles/globals.css   # Tailwind v4 theme tokens + component classes
-│   └── types/template.type.ts
+├── app/                 # App Router routes, layout, sitemap.ts, robots.ts, icons
+├── components/
+│   ├── animations/      # Motion-only: AnimatedSection, RevealHeading, ImageReveal, Parallax, Stagger, MotionProvider
+│   ├── common/          # Container, SectionHeader, Breadcrumb, FAQAccordion, InquiryButton, WhatsAppButton, ScrollToTop…
+│   ├── jewellery/       # JewelleryCard, JewelleryGrid, CollectionCard, CollectionFilter, ImageGallery, ImageLightbox, ProductImageGallery, ProductSlider
+│   ├── layout/          # Header, MegaMenu, MobileMenu, SearchOverlay, Footer, Logo
+│   └── sections/        # HeroSlider, InnerPageHero, CategoryGrid, … PageRenderer
+├── data/template.json   # ALL site content
+├── hooks/               # useLockBodyScroll, useEscapeKey, useScrolled
+├── lib/                 # data accessors, SEO helpers, utils
+├── styles/globals.css   # Tailwind v4 theme tokens + component classes
+├── types/template.type.ts
 ├── IMAGE_MANIFEST.md        # every image with its size and generation prompt
 └── next.config.ts
 ```
 
-## Content model (`src/data/template.json`)
+## Content model (`data/template.json`)
 
 All content lives in one JSON file:
 
@@ -134,11 +132,11 @@ All content lives in one JSON file:
 - **Reorder, add or remove sections** on any page by editing its `components` array. `PageRenderer` maps each `key` to a component and loads `sections[key].variants[component]`.
 - **Layouts are data-driven.** Most sections have a `layout` field, for example `InnerPageHero`: `split | cinematic | framed | minimal | centered`; `TypeShowcase`: `tabs | alternating | cards | stacked`; `InfoGuide`: `cards | table | split | steps | media`. That is how each page gets its own composition from shared components.
 - **Jewellery** is listed once in the catalogue (`JewelleryDetails`). Sections refer to pieces by `slug`, and `generateStaticParams()` builds every `/jewellery/[slug]` page at build time.
-- All JSON is typed in `src/types/template.type.ts`. The JSON is only read in Server Components (`src/lib/data.ts`), so it never ships to the browser in full.
+- All JSON is typed in `types/template.type.ts`. The JSON is only read in Server Components (`lib/data.ts`), so it never ships to the browser in full.
 
 ### Contact form behaviour
 
-The form validates name, email, phone (10–15 digits), interest, message and consent. It then **hands the enquiry to WhatsApp or the visitor's email app** (`common.contact.form.submitMethod`), and the visitor can choose the other channel too. It never shows a "sent successfully" message, because a static site cannot confirm delivery. To use a form service instead (Formspree, Getform, etc.), replace `send()` in `src/components/sections/ContactForm.tsx`.
+The form validates name, email, phone (10–15 digits), interest, message and consent. It then **hands the enquiry to WhatsApp or the visitor's email app** (`common.contact.form.submitMethod`), and the visitor can choose the other channel too. It never shows a "sent successfully" message, because a static site cannot confirm delivery. To use a form service instead (Formspree, Getform, etc.), replace `send()` in `components/sections/ContactForm.tsx`.
 
 "Enquire Now" on a jewellery page links to `/contact/?item=<name>#enquiry`, which pre-fills the piece in the enquiry.
 

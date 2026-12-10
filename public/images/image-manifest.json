@@ -1,11 +1,11 @@
 {
   "generatedNote": "Interim art plates are rendered by scripts/generate-images.mjs. Replace each file with a photograph generated from its prompt, keeping the same path and dimensions.",
-  "count": 422,
+  "count": 427,
   "images": [
     {
       "path": "/images/about/about-artisan-hands.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 455,
+      "height": 341,
       "usage": "about",
       "motif": {
         "kind": "artisan",
@@ -18,8 +18,8 @@
     },
     {
       "path": "/images/about/about-jewellery-still-life.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 362,
+      "height": 272,
       "usage": "about",
       "motif": {
         "kind": "flatlay",
@@ -32,8 +32,8 @@
     },
     {
       "path": "/images/about/about-ring-macro.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 760,
+      "height": 570,
       "usage": "about",
       "motif": {
         "kind": "ring",
@@ -48,8 +48,8 @@
     },
     {
       "path": "/images/about/about-showroom-display.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 389,
+      "height": 292,
       "usage": "about",
       "motif": {
         "kind": "showroom",
@@ -61,8 +61,8 @@
     },
     {
       "path": "/images/about/faq-ring-box.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 427,
+      "height": 512,
       "usage": "gallery",
       "motif": {
         "kind": "box",
@@ -75,8 +75,8 @@
     },
     {
       "path": "/images/about/journey-atelier.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 313,
+      "height": 209,
       "usage": "craft",
       "motif": {
         "kind": "artisan",
@@ -89,8 +89,8 @@
     },
     {
       "path": "/images/about/journey-collections.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 319,
+      "height": 213,
       "usage": "craft",
       "motif": {
         "kind": "flatlay",
@@ -103,8 +103,8 @@
     },
     {
       "path": "/images/about/journey-heirloom.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 544,
+      "height": 363,
       "usage": "craft",
       "motif": {
         "kind": "necklace",
@@ -118,8 +118,8 @@
     },
     {
       "path": "/images/about/journey-sketch.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 583,
+      "height": 389,
       "usage": "craft",
       "motif": {
         "kind": "sketch",
@@ -131,8 +131,8 @@
     },
     {
       "path": "/images/about/journey-your-story.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 374,
+      "height": 249,
       "usage": "craft",
       "motif": {
         "kind": "ring",
@@ -146,8 +146,8 @@
     },
     {
       "path": "/images/about/mission-necklace-bust.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 213,
+      "height": 256,
       "usage": "gallery",
       "motif": {
         "kind": "bust",
@@ -161,8 +161,8 @@
     },
     {
       "path": "/images/about/philosophy-silk.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 721,
+      "height": 244,
       "usage": "banner",
       "motif": {
         "kind": "texture",
@@ -173,8 +173,8 @@
     },
     {
       "path": "/images/about/story-heirloom.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 257,
+      "height": 193,
       "usage": "about",
       "motif": {
         "kind": "box",
@@ -187,8 +187,8 @@
     },
     {
       "path": "/images/about/story-quote-velvet.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1440,
+      "height": 488,
       "usage": "banner",
       "motif": {
         "kind": "texture",
@@ -199,8 +199,8 @@
     },
     {
       "path": "/images/about/story-sketchbook.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 501,
+      "height": 376,
       "usage": "about",
       "motif": {
         "kind": "sketch",
@@ -212,8 +212,8 @@
     },
     {
       "path": "/images/about/why-gift-box.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 356,
+      "height": 427,
       "usage": "gallery",
       "motif": {
         "kind": "box",
@@ -226,8 +226,8 @@
     },
     {
       "path": "/images/bangles/bangle-craft.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 261,
+      "height": 174,
       "usage": "craft",
       "motif": {
         "kind": "tools",
@@ -239,8 +239,8 @@
     },
     {
       "path": "/images/bangles/bangles-bridal.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 336,
+      "height": 420,
       "usage": "category",
       "motif": {
         "folder": "bangles",
@@ -255,8 +255,8 @@
     },
     {
       "path": "/images/bangles/bangles-contemporary.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 279,
+      "height": 349,
       "usage": "category",
       "motif": {
         "folder": "bangles",
@@ -271,8 +271,8 @@
     },
     {
       "path": "/images/bangles/bangles-diamond.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 297,
+      "height": 371,
       "usage": "category",
       "motif": {
         "folder": "bangles",
@@ -287,8 +287,8 @@
     },
     {
       "path": "/images/bangles/bangles-gold.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 217,
+      "height": 271,
       "usage": "category",
       "motif": {
         "folder": "bangles",
@@ -303,8 +303,8 @@
     },
     {
       "path": "/images/bangles/infinity-diamond-bangle-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 407,
+      "height": 407,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -319,8 +319,8 @@
     },
     {
       "path": "/images/bangles/infinity-diamond-bangle-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 456,
+      "height": 456,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -335,8 +335,8 @@
     },
     {
       "path": "/images/bangles/infinity-diamond-bangle-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 404,
+      "height": 404,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -351,8 +351,8 @@
     },
     {
       "path": "/images/bangles/infinity-diamond-bangle-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 202,
+      "height": 202,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -367,8 +367,8 @@
     },
     {
       "path": "/images/bangles/infinity-diamond-bangle.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 262,
+      "height": 262,
       "usage": "product",
       "motif": {
         "kind": "bangle",
@@ -382,8 +382,8 @@
     },
     {
       "path": "/images/bangles/meridian-open-bangle-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 223,
+      "height": 223,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -398,8 +398,8 @@
     },
     {
       "path": "/images/bangles/meridian-open-bangle-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 131,
+      "height": 131,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -414,8 +414,8 @@
     },
     {
       "path": "/images/bangles/meridian-open-bangle-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 270,
+      "height": 270,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -430,8 +430,8 @@
     },
     {
       "path": "/images/bangles/meridian-open-bangle-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 274,
+      "height": 274,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -446,8 +446,8 @@
     },
     {
       "path": "/images/bangles/meridian-open-bangle.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 321,
+      "height": 321,
       "usage": "product",
       "motif": {
         "kind": "bangle",
@@ -461,8 +461,8 @@
     },
     {
       "path": "/images/bangles/nakshi-carved-bangles-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 289,
+      "height": 289,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -477,8 +477,8 @@
     },
     {
       "path": "/images/bangles/nakshi-carved-bangles-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 213,
+      "height": 213,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -493,8 +493,8 @@
     },
     {
       "path": "/images/bangles/nakshi-carved-bangles-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 407,
+      "height": 407,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -509,8 +509,8 @@
     },
     {
       "path": "/images/bangles/nakshi-carved-bangles-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 456,
+      "height": 456,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -525,8 +525,8 @@
     },
     {
       "path": "/images/bangles/nakshi-carved-bangles.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 490,
+      "height": 490,
       "usage": "product",
       "motif": {
         "kind": "bangle",
@@ -540,8 +540,8 @@
     },
     {
       "path": "/images/bangles/rajwada-polki-bangles-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 278,
+      "height": 278,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -556,8 +556,8 @@
     },
     {
       "path": "/images/bangles/rajwada-polki-bangles-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 202,
+      "height": 202,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -572,8 +572,8 @@
     },
     {
       "path": "/images/bangles/rajwada-polki-bangles-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 226,
+      "height": 226,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -588,8 +588,8 @@
     },
     {
       "path": "/images/bangles/rajwada-polki-bangles-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 223,
+      "height": 223,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -604,8 +604,8 @@
     },
     {
       "path": "/images/bangles/rajwada-polki-bangles.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 155,
+      "height": 155,
       "usage": "product",
       "motif": {
         "kind": "bangle",
@@ -619,8 +619,8 @@
     },
     {
       "path": "/images/bangles/shringar-bridal-kadas-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 270,
+      "height": 270,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -635,8 +635,8 @@
     },
     {
       "path": "/images/bangles/shringar-bridal-kadas-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 274,
+      "height": 274,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -651,8 +651,8 @@
     },
     {
       "path": "/images/bangles/shringar-bridal-kadas-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 261,
+      "height": 261,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -667,8 +667,8 @@
     },
     {
       "path": "/images/bangles/shringar-bridal-kadas-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 289,
+      "height": 289,
       "usage": "detail",
       "motif": {
         "kind": "bangle",
@@ -683,8 +683,8 @@
     },
     {
       "path": "/images/bangles/shringar-bridal-kadas.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 253,
+      "height": 253,
       "usage": "product",
       "motif": {
         "kind": "bangle",
@@ -698,8 +698,8 @@
     },
     {
       "path": "/images/banners/banner-about.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 966,
+      "height": 327,
       "usage": "banner",
       "motif": {
         "kind": "artisan",
@@ -713,8 +713,8 @@
     },
     {
       "path": "/images/banners/banner-bangles.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 878,
+      "height": 297,
       "usage": "banner",
       "motif": {
         "kind": "bangle",
@@ -729,8 +729,8 @@
     },
     {
       "path": "/images/banners/banner-bracelets.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 751,
+      "height": 254,
       "usage": "banner",
       "motif": {
         "kind": "bracelet",
@@ -745,8 +745,8 @@
     },
     {
       "path": "/images/banners/banner-bridal.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1078,
+      "height": 365,
       "usage": "banner",
       "motif": {
         "kind": "bust",
@@ -761,8 +761,8 @@
     },
     {
       "path": "/images/banners/banner-care.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1440,
+      "height": 488,
       "usage": "banner",
       "motif": {
         "kind": "box",
@@ -776,8 +776,8 @@
     },
     {
       "path": "/images/banners/banner-collections.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1082,
+      "height": 366,
       "usage": "banner",
       "motif": {
         "kind": "flatlay",
@@ -790,8 +790,8 @@
     },
     {
       "path": "/images/banners/banner-contact.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1196,
+      "height": 405,
       "usage": "banner",
       "motif": {
         "kind": "showroom",
@@ -804,8 +804,8 @@
     },
     {
       "path": "/images/banners/banner-contemporary.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 727,
+      "height": 246,
       "usage": "banner",
       "motif": {
         "kind": "bangle",
@@ -820,8 +820,8 @@
     },
     {
       "path": "/images/banners/banner-craftsmanship.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1007,
+      "height": 341,
       "usage": "banner",
       "motif": {
         "kind": "artisan",
@@ -835,8 +835,8 @@
     },
     {
       "path": "/images/banners/banner-diamond.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 855,
+      "height": 289,
       "usage": "banner",
       "motif": {
         "kind": "gem",
@@ -850,8 +850,8 @@
     },
     {
       "path": "/images/banners/banner-earrings.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1239,
+      "height": 419,
       "usage": "banner",
       "motif": {
         "kind": "bust",
@@ -881,8 +881,8 @@
     },
     {
       "path": "/images/banners/banner-faq.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1440,
+      "height": 488,
       "usage": "banner",
       "motif": {
         "kind": "texture",
@@ -893,8 +893,8 @@
     },
     {
       "path": "/images/banners/banner-featured-signature.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1091,
+      "height": 369,
       "usage": "banner",
       "motif": {
         "kind": "necklace",
@@ -909,8 +909,8 @@
     },
     {
       "path": "/images/banners/banner-gallery.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 674,
+      "height": 228,
       "usage": "banner",
       "motif": {
         "kind": "flatlay",
@@ -924,8 +924,8 @@
     },
     {
       "path": "/images/banners/banner-gold.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1440,
+      "height": 488,
       "usage": "banner",
       "motif": {
         "kind": "necklace",
@@ -940,8 +940,8 @@
     },
     {
       "path": "/images/banners/banner-jewellery-details.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 721,
+      "height": 244,
       "usage": "banner",
       "motif": {
         "kind": "texture",
@@ -952,8 +952,8 @@
     },
     {
       "path": "/images/banners/banner-necklaces.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 987,
+      "height": 334,
       "usage": "banner",
       "motif": {
         "kind": "necklace",
@@ -968,8 +968,8 @@
     },
     {
       "path": "/images/banners/banner-our-story.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1286,
+      "height": 435,
       "usage": "banner",
       "motif": {
         "kind": "bust",
@@ -984,8 +984,8 @@
     },
     {
       "path": "/images/banners/banner-pendants.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1440,
+      "height": 488,
       "usage": "banner",
       "motif": {
         "kind": "pendant",
@@ -1000,8 +1000,8 @@
     },
     {
       "path": "/images/banners/banner-platinum.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1250,
+      "height": 423,
       "usage": "banner",
       "motif": {
         "kind": "ring",
@@ -1016,8 +1016,8 @@
     },
     {
       "path": "/images/banners/banner-rings.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1440,
+      "height": 488,
       "usage": "banner",
       "motif": {
         "kind": "ring",
@@ -1032,8 +1032,8 @@
     },
     {
       "path": "/images/banners/banner-signature.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1440,
+      "height": 488,
       "usage": "banner",
       "motif": {
         "kind": "bust",
@@ -1048,8 +1048,8 @@
     },
     {
       "path": "/images/banners/banner-silver.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1440,
+      "height": 488,
       "usage": "banner",
       "motif": {
         "kind": "necklace",
@@ -1064,8 +1064,8 @@
     },
     {
       "path": "/images/banners/banner-story-signature.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1083,
+      "height": 367,
       "usage": "banner",
       "motif": {
         "kind": "necklace",
@@ -1080,8 +1080,8 @@
     },
     {
       "path": "/images/banners/banner-traditional.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 813,
+      "height": 275,
       "usage": "banner",
       "motif": {
         "kind": "bust",
@@ -1096,8 +1096,8 @@
     },
     {
       "path": "/images/banners/cta-about.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1440,
+      "height": 488,
       "usage": "banner",
       "motif": {
         "kind": "showroom",
@@ -1109,8 +1109,8 @@
     },
     {
       "path": "/images/banners/cta-bangles.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 658,
+      "height": 223,
       "usage": "banner",
       "motif": {
         "kind": "bangle",
@@ -1124,8 +1124,8 @@
     },
     {
       "path": "/images/banners/cta-contemporary.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1440,
+      "height": 488,
       "usage": "banner",
       "motif": {
         "kind": "ring",
@@ -1139,8 +1139,8 @@
     },
     {
       "path": "/images/banners/cta-craftsmanship.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1440,
+      "height": 488,
       "usage": "banner",
       "motif": {
         "kind": "sketch",
@@ -1152,8 +1152,8 @@
     },
     {
       "path": "/images/banners/cta-diamond.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 835,
+      "height": 283,
       "usage": "banner",
       "motif": {
         "kind": "gems",
@@ -1166,8 +1166,8 @@
     },
     {
       "path": "/images/banners/cta-engagement.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1440,
+      "height": 488,
       "usage": "banner",
       "motif": {
         "kind": "ring",
@@ -1181,8 +1181,8 @@
     },
     {
       "path": "/images/banners/cta-gold.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 764,
+      "height": 259,
       "usage": "banner",
       "motif": {
         "kind": "flatlay",
@@ -1195,8 +1195,8 @@
     },
     {
       "path": "/images/banners/cta-necklaces.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1354,
+      "height": 458,
       "usage": "banner",
       "motif": {
         "kind": "necklace",
@@ -1210,8 +1210,8 @@
     },
     {
       "path": "/images/banners/cta-pendants.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1301,
+      "height": 440,
       "usage": "banner",
       "motif": {
         "kind": "box",
@@ -1224,8 +1224,8 @@
     },
     {
       "path": "/images/banners/cta-platinum.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1440,
+      "height": 488,
       "usage": "banner",
       "motif": {
         "kind": "necklace",
@@ -1239,8 +1239,8 @@
     },
     {
       "path": "/images/banners/cta-rings.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1379,
+      "height": 467,
       "usage": "banner",
       "motif": {
         "kind": "ring",
@@ -1254,8 +1254,8 @@
     },
     {
       "path": "/images/bracelets/bracelets-chain.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 457,
+      "height": 571,
       "usage": "category",
       "motif": {
         "folder": "bracelets",
@@ -1270,8 +1270,8 @@
     },
     {
       "path": "/images/bracelets/bracelets-diamond.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 295,
+      "height": 369,
       "usage": "category",
       "motif": {
         "folder": "bracelets",
@@ -1286,8 +1286,8 @@
     },
     {
       "path": "/images/bracelets/bracelets-gold.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 353,
+      "height": 441,
       "usage": "category",
       "motif": {
         "folder": "bracelets",
@@ -1302,8 +1302,8 @@
     },
     {
       "path": "/images/bracelets/bracelets-tennis.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 248,
+      "height": 310,
       "usage": "category",
       "motif": {
         "folder": "bracelets",
@@ -1318,8 +1318,8 @@
     },
     {
       "path": "/images/bracelets/cascade-tennis-bracelet-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 395,
+      "height": 395,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1334,8 +1334,8 @@
     },
     {
       "path": "/images/bracelets/cascade-tennis-bracelet-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 309,
+      "height": 309,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1350,8 +1350,8 @@
     },
     {
       "path": "/images/bracelets/cascade-tennis-bracelet-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 290,
+      "height": 290,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1366,8 +1366,8 @@
     },
     {
       "path": "/images/bracelets/cascade-tennis-bracelet-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 219,
+      "height": 219,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1382,8 +1382,8 @@
     },
     {
       "path": "/images/bracelets/cascade-tennis-bracelet.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 421,
+      "height": 421,
       "usage": "product",
       "motif": {
         "kind": "bracelet",
@@ -1397,8 +1397,8 @@
     },
     {
       "path": "/images/bracelets/florette-diamond-bracelet-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 239,
+      "height": 239,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1413,8 +1413,8 @@
     },
     {
       "path": "/images/bracelets/florette-diamond-bracelet-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 326,
+      "height": 326,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1429,8 +1429,8 @@
     },
     {
       "path": "/images/bracelets/florette-diamond-bracelet-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 650,
+      "height": 650,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1445,8 +1445,8 @@
     },
     {
       "path": "/images/bracelets/florette-diamond-bracelet-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 555,
+      "height": 555,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1461,8 +1461,8 @@
     },
     {
       "path": "/images/bracelets/florette-diamond-bracelet.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 385,
+      "height": 385,
       "usage": "product",
       "motif": {
         "kind": "bracelet",
@@ -1476,8 +1476,8 @@
     },
     {
       "path": "/images/bracelets/heritage-link-bracelet-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 408,
+      "height": 408,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1492,8 +1492,8 @@
     },
     {
       "path": "/images/bracelets/heritage-link-bracelet-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 243,
+      "height": 243,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1508,8 +1508,8 @@
     },
     {
       "path": "/images/bracelets/heritage-link-bracelet-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 290,
+      "height": 290,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1524,8 +1524,8 @@
     },
     {
       "path": "/images/bracelets/heritage-link-bracelet-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 390,
+      "height": 390,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1540,8 +1540,8 @@
     },
     {
       "path": "/images/bracelets/heritage-link-bracelet.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 320,
+      "height": 320,
       "usage": "product",
       "motif": {
         "kind": "bracelet",
@@ -1555,8 +1555,8 @@
     },
     {
       "path": "/images/bracelets/orbit-platinum-bracelet-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 348,
+      "height": 348,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1571,8 +1571,8 @@
     },
     {
       "path": "/images/bracelets/orbit-platinum-bracelet-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 395,
+      "height": 395,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1587,8 +1587,8 @@
     },
     {
       "path": "/images/bracelets/orbit-platinum-bracelet-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 309,
+      "height": 309,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1603,8 +1603,8 @@
     },
     {
       "path": "/images/bracelets/orbit-platinum-bracelet-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 219,
+      "height": 219,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1619,8 +1619,8 @@
     },
     {
       "path": "/images/bracelets/orbit-platinum-bracelet.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 421,
+      "height": 421,
       "usage": "product",
       "motif": {
         "kind": "bracelet",
@@ -1634,8 +1634,8 @@
     },
     {
       "path": "/images/bracelets/sculpt-silver-cuff-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 239,
+      "height": 239,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1650,8 +1650,8 @@
     },
     {
       "path": "/images/bracelets/sculpt-silver-cuff-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 326,
+      "height": 326,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1666,8 +1666,8 @@
     },
     {
       "path": "/images/bracelets/sculpt-silver-cuff-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 650,
+      "height": 650,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1682,8 +1682,8 @@
     },
     {
       "path": "/images/bracelets/sculpt-silver-cuff-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 555,
+      "height": 555,
       "usage": "detail",
       "motif": {
         "kind": "bracelet",
@@ -1698,8 +1698,8 @@
     },
     {
       "path": "/images/bracelets/sculpt-silver-cuff.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 385,
+      "height": 385,
       "usage": "product",
       "motif": {
         "kind": "bracelet",
@@ -1713,8 +1713,8 @@
     },
     {
       "path": "/images/bracelets/styling-solo.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 474,
+      "height": 569,
       "usage": "gallery",
       "motif": {
         "kind": "bracelet",
@@ -1728,8 +1728,8 @@
     },
     {
       "path": "/images/bracelets/styling-stack.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 333,
+      "height": 400,
       "usage": "gallery",
       "motif": {
         "kind": "bangle",
@@ -1743,8 +1743,8 @@
     },
     {
       "path": "/images/bracelets/styling-watch.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 456,
+      "height": 547,
       "usage": "gallery",
       "motif": {
         "kind": "bracelet",
@@ -1758,8 +1758,8 @@
     },
     {
       "path": "/images/bridal/bridal-appointment.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 242,
+      "height": 182,
       "usage": "about",
       "motif": {
         "kind": "showroom",
@@ -1771,8 +1771,8 @@
     },
     {
       "path": "/images/bridal/bridal-banner-home.webp",
-      "width": 1920,
-      "height": 1080,
+      "width": 411,
+      "height": 231,
       "usage": "hero",
       "motif": {
         "kind": "bust",
@@ -1787,8 +1787,8 @@
     },
     {
       "path": "/images/bridal/bridal-contemporary.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 608,
+      "height": 760,
       "usage": "category",
       "motif": {
         "folder": "bridal",
@@ -1803,8 +1803,8 @@
     },
     {
       "path": "/images/bridal/bridal-intro-hands.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 183,
+      "height": 137,
       "usage": "about",
       "motif": {
         "kind": "bangle",
@@ -1818,8 +1818,8 @@
     },
     {
       "path": "/images/bridal/bridal-intro-main.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 324,
+      "height": 243,
       "usage": "about",
       "motif": {
         "kind": "flatlay",
@@ -1832,8 +1832,8 @@
     },
     {
       "path": "/images/bridal/bridal-set-feature.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 760,
+      "height": 570,
       "usage": "about",
       "motif": {
         "kind": "box",
@@ -1846,8 +1846,8 @@
     },
     {
       "path": "/images/bridal/bridal-traditional.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 394,
+      "height": 493,
       "usage": "category",
       "motif": {
         "folder": "bridal",
@@ -1862,8 +1862,8 @@
     },
     {
       "path": "/images/bridal/styling-haldi.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 188,
+      "height": 226,
       "usage": "gallery",
       "motif": {
         "kind": "bust",
@@ -1877,8 +1877,8 @@
     },
     {
       "path": "/images/bridal/styling-mehendi.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 217,
+      "height": 260,
       "usage": "gallery",
       "motif": {
         "kind": "bust",
@@ -1892,8 +1892,8 @@
     },
     {
       "path": "/images/bridal/styling-reception.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 210,
+      "height": 252,
       "usage": "gallery",
       "motif": {
         "kind": "bust",
@@ -1907,8 +1907,8 @@
     },
     {
       "path": "/images/bridal/styling-wedding.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 234,
+      "height": 281,
       "usage": "gallery",
       "motif": {
         "kind": "bust",
@@ -1922,8 +1922,8 @@
     },
     {
       "path": "/images/care/care-diamond.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 534,
+      "height": 668,
       "usage": "category",
       "motif": {
         "kind": "ring",
@@ -1937,8 +1937,8 @@
     },
     {
       "path": "/images/care/care-faq.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 272,
+      "height": 326,
       "usage": "gallery",
       "motif": {
         "kind": "tools",
@@ -1950,8 +1950,8 @@
     },
     {
       "path": "/images/care/care-gold.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 476,
+      "height": 595,
       "usage": "category",
       "motif": {
         "kind": "necklace",
@@ -1965,8 +1965,8 @@
     },
     {
       "path": "/images/care/care-platinum.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 608,
+      "height": 760,
       "usage": "category",
       "motif": {
         "kind": "ring",
@@ -1980,8 +1980,8 @@
     },
     {
       "path": "/images/care/care-silver.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 503,
+      "height": 629,
       "usage": "category",
       "motif": {
         "kind": "necklace",
@@ -1995,8 +1995,8 @@
     },
     {
       "path": "/images/care/care-storage.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 633,
+      "height": 760,
       "usage": "gallery",
       "motif": {
         "kind": "box",
@@ -2009,8 +2009,8 @@
     },
     {
       "path": "/images/collections/bento-diamond.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 393,
+      "height": 491,
       "usage": "category",
       "motif": {
         "kind": "necklace",
@@ -2024,8 +2024,8 @@
     },
     {
       "path": "/images/collections/bento-gold.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 276,
+      "height": 345,
       "usage": "category",
       "motif": {
         "kind": "necklace",
@@ -2039,8 +2039,8 @@
     },
     {
       "path": "/images/collections/bento-platinum.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 608,
+      "height": 760,
       "usage": "category",
       "motif": {
         "kind": "ring",
@@ -2054,8 +2054,8 @@
     },
     {
       "path": "/images/collections/bento-silver.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 265,
+      "height": 331,
       "usage": "category",
       "motif": {
         "kind": "necklace",
@@ -2069,8 +2069,8 @@
     },
     {
       "path": "/images/collections/category-bangles.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 419,
+      "height": 524,
       "usage": "category",
       "motif": {
         "kind": "bangle",
@@ -2084,8 +2084,8 @@
     },
     {
       "path": "/images/collections/category-bracelets.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 295,
+      "height": 369,
       "usage": "category",
       "motif": {
         "kind": "bracelet",
@@ -2099,8 +2099,8 @@
     },
     {
       "path": "/images/collections/category-earrings.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 312,
+      "height": 390,
       "usage": "category",
       "motif": {
         "kind": "earring",
@@ -2114,8 +2114,8 @@
     },
     {
       "path": "/images/collections/category-necklaces.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 312,
+      "height": 390,
       "usage": "category",
       "motif": {
         "kind": "necklace",
@@ -2129,8 +2129,8 @@
     },
     {
       "path": "/images/collections/category-pendants.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 575,
+      "height": 719,
       "usage": "category",
       "motif": {
         "kind": "pendant",
@@ -2144,8 +2144,8 @@
     },
     {
       "path": "/images/collections/category-ring-contemporary.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 340,
+      "height": 425,
       "usage": "category",
       "motif": {
         "kind": "ring",
@@ -2159,8 +2159,8 @@
     },
     {
       "path": "/images/collections/category-ring-diamond.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 540,
+      "height": 675,
       "usage": "category",
       "motif": {
         "kind": "ring",
@@ -2174,8 +2174,8 @@
     },
     {
       "path": "/images/collections/category-ring-engagement.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 307,
+      "height": 384,
       "usage": "category",
       "motif": {
         "kind": "ring",
@@ -2189,8 +2189,8 @@
     },
     {
       "path": "/images/collections/category-ring-gold.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 389,
+      "height": 486,
       "usage": "category",
       "motif": {
         "kind": "ring",
@@ -2204,8 +2204,8 @@
     },
     {
       "path": "/images/collections/category-rings.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 369,
+      "height": 461,
       "usage": "category",
       "motif": {
         "kind": "ring",
@@ -2219,8 +2219,8 @@
     },
     {
       "path": "/images/collections/category-silver-earrings.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 241,
+      "height": 301,
       "usage": "category",
       "motif": {
         "kind": "earring",
@@ -2234,8 +2234,8 @@
     },
     {
       "path": "/images/collections/category-silver-necklaces.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 360,
+      "height": 450,
       "usage": "category",
       "motif": {
         "kind": "necklace",
@@ -2249,8 +2249,8 @@
     },
     {
       "path": "/images/collections/category-silver-rings.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 299,
+      "height": 374,
       "usage": "category",
       "motif": {
         "kind": "ring",
@@ -2264,8 +2264,8 @@
     },
     {
       "path": "/images/collections/collection-bridal.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 191,
+      "height": 239,
       "usage": "category",
       "motif": {
         "kind": "bust",
@@ -2279,8 +2279,8 @@
     },
     {
       "path": "/images/collections/collection-contemporary.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 421,
+      "height": 316,
       "usage": "about",
       "motif": {
         "kind": "bangle",
@@ -2294,8 +2294,8 @@
     },
     {
       "path": "/images/collections/collection-diamond.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 450,
+      "height": 562,
       "usage": "category",
       "motif": {
         "kind": "ring",
@@ -2309,8 +2309,8 @@
     },
     {
       "path": "/images/collections/collection-engagement.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 565,
+      "height": 706,
       "usage": "category",
       "motif": {
         "kind": "ring",
@@ -2324,8 +2324,8 @@
     },
     {
       "path": "/images/collections/collection-gold.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 357,
+      "height": 446,
       "usage": "category",
       "motif": {
         "kind": "necklace",
@@ -2339,8 +2339,8 @@
     },
     {
       "path": "/images/collections/collection-platinum.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 587,
+      "height": 440,
       "usage": "about",
       "motif": {
         "kind": "bracelet",
@@ -2354,8 +2354,8 @@
     },
     {
       "path": "/images/collections/collection-silver.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 219,
+      "height": 274,
       "usage": "category",
       "motif": {
         "kind": "earring",
@@ -2369,8 +2369,8 @@
     },
     {
       "path": "/images/collections/collection-traditional.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 423,
+      "height": 529,
       "usage": "category",
       "motif": {
         "kind": "earring",
@@ -2384,8 +2384,8 @@
     },
     {
       "path": "/images/collections/mega-bangles.webp",
-      "width": 600,
-      "height": 750,
+      "width": 500,
+      "height": 625,
       "usage": "mega",
       "motif": {
         "kind": "bangle",
@@ -2399,8 +2399,8 @@
     },
     {
       "path": "/images/collections/mega-bracelets.webp",
-      "width": 600,
-      "height": 750,
+      "width": 420,
+      "height": 525,
       "usage": "mega",
       "motif": {
         "kind": "bracelet",
@@ -2414,8 +2414,8 @@
     },
     {
       "path": "/images/collections/mega-earrings.webp",
-      "width": 600,
-      "height": 750,
+      "width": 489,
+      "height": 611,
       "usage": "mega",
       "motif": {
         "kind": "earring",
@@ -2429,8 +2429,8 @@
     },
     {
       "path": "/images/collections/mega-featured-bridal.webp",
-      "width": 600,
-      "height": 750,
+      "width": 186,
+      "height": 232,
       "usage": "mega",
       "motif": {
         "kind": "bust",
@@ -2444,8 +2444,8 @@
     },
     {
       "path": "/images/collections/mega-featured-jewellery.webp",
-      "width": 600,
-      "height": 750,
+      "width": 202,
+      "height": 252,
       "usage": "mega",
       "motif": {
         "kind": "flatlay",
@@ -2458,8 +2458,8 @@
     },
     {
       "path": "/images/collections/mega-necklaces.webp",
-      "width": 600,
-      "height": 750,
+      "width": 390,
+      "height": 487,
       "usage": "mega",
       "motif": {
         "kind": "necklace",
@@ -2473,8 +2473,8 @@
     },
     {
       "path": "/images/collections/mega-pendants.webp",
-      "width": 600,
-      "height": 750,
+      "width": 397,
+      "height": 496,
       "usage": "mega",
       "motif": {
         "kind": "pendant",
@@ -2488,8 +2488,8 @@
     },
     {
       "path": "/images/collections/mega-rings.webp",
-      "width": 600,
-      "height": 750,
+      "width": 554,
+      "height": 692,
       "usage": "mega",
       "motif": {
         "kind": "ring",
@@ -2503,8 +2503,8 @@
     },
     {
       "path": "/images/contact/showroom-interior.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 678,
+      "height": 508,
       "usage": "about",
       "motif": {
         "kind": "showroom",
@@ -2516,8 +2516,8 @@
     },
     {
       "path": "/images/contact/showroom-lounge.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 389,
+      "height": 292,
       "usage": "about",
       "motif": {
         "kind": "showroom",
@@ -2529,8 +2529,8 @@
     },
     {
       "path": "/images/contemporary/contemporary-everyday.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 382,
+      "height": 478,
       "usage": "category",
       "motif": {
         "folder": "contemporary",
@@ -2545,8 +2545,8 @@
     },
     {
       "path": "/images/contemporary/contemporary-geometric.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 489,
+      "height": 611,
       "usage": "category",
       "motif": {
         "folder": "contemporary",
@@ -2561,8 +2561,8 @@
     },
     {
       "path": "/images/contemporary/contemporary-minimal.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 278,
+      "height": 348,
       "usage": "category",
       "motif": {
         "folder": "contemporary",
@@ -2577,8 +2577,8 @@
     },
     {
       "path": "/images/contemporary/contemporary-statement.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 353,
+      "height": 441,
       "usage": "category",
       "motif": {
         "folder": "contemporary",
@@ -2593,8 +2593,8 @@
     },
     {
       "path": "/images/contemporary/lookbook-dinner.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 214,
+      "height": 257,
       "usage": "gallery",
       "motif": {
         "kind": "bust",
@@ -2608,8 +2608,8 @@
     },
     {
       "path": "/images/contemporary/lookbook-gallery.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 252,
+      "height": 302,
       "usage": "gallery",
       "motif": {
         "kind": "bracelet",
@@ -2623,8 +2623,8 @@
     },
     {
       "path": "/images/contemporary/lookbook-monday.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 479,
+      "height": 575,
       "usage": "gallery",
       "motif": {
         "kind": "bust",
@@ -2638,8 +2638,8 @@
     },
     {
       "path": "/images/contemporary/lookbook-studio.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 633,
+      "height": 760,
       "usage": "gallery",
       "motif": {
         "kind": "necklace",
@@ -2653,8 +2653,8 @@
     },
     {
       "path": "/images/contemporary/lookbook-weekend.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 255,
+      "height": 306,
       "usage": "gallery",
       "motif": {
         "kind": "earring",
@@ -2668,8 +2668,8 @@
     },
     {
       "path": "/images/craftsmanship/craft-detailing.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 212,
+      "height": 141,
       "usage": "craft",
       "motif": {
         "kind": "tools",
@@ -2681,8 +2681,8 @@
     },
     {
       "path": "/images/craftsmanship/craft-gemstone-selection.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 347,
+      "height": 231,
       "usage": "craft",
       "motif": {
         "kind": "gems",
@@ -2695,8 +2695,8 @@
     },
     {
       "path": "/images/craftsmanship/craft-handcrafting.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 502,
+      "height": 335,
       "usage": "craft",
       "motif": {
         "kind": "artisan",
@@ -2709,8 +2709,8 @@
     },
     {
       "path": "/images/craftsmanship/craft-sketching.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 583,
+      "height": 389,
       "usage": "craft",
       "motif": {
         "kind": "sketch",
@@ -2722,8 +2722,8 @@
     },
     {
       "path": "/images/craftsmanship/gold-casting.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 261,
+      "height": 174,
       "usage": "craft",
       "motif": {
         "kind": "tools",
@@ -2735,8 +2735,8 @@
     },
     {
       "path": "/images/craftsmanship/gold-finishing.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 439,
+      "height": 293,
       "usage": "craft",
       "motif": {
         "kind": "bangle",
@@ -2750,8 +2750,8 @@
     },
     {
       "path": "/images/craftsmanship/gold-granulation.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 760,
+      "height": 507,
       "usage": "craft",
       "motif": {
         "kind": "earring",
@@ -2766,8 +2766,8 @@
     },
     {
       "path": "/images/craftsmanship/philosophy-bench.webp",
-      "width": 1920,
-      "height": 650,
+      "width": 1440,
+      "height": 488,
       "usage": "banner",
       "motif": {
         "kind": "texture",
@@ -2778,8 +2778,8 @@
     },
     {
       "path": "/images/craftsmanship/process-finishing.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 325,
+      "height": 217,
       "usage": "craft",
       "motif": {
         "kind": "box",
@@ -2792,8 +2792,8 @@
     },
     {
       "path": "/images/craftsmanship/process-material.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 345,
+      "height": 230,
       "usage": "craft",
       "motif": {
         "kind": "gems",
@@ -2806,8 +2806,8 @@
     },
     {
       "path": "/images/craftsmanship/process-polishing.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 292,
+      "height": 195,
       "usage": "craft",
       "motif": {
         "kind": "tools",
@@ -2819,8 +2819,8 @@
     },
     {
       "path": "/images/craftsmanship/process-setting.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 349,
+      "height": 233,
       "usage": "craft",
       "motif": {
         "kind": "artisan",
@@ -2833,8 +2833,8 @@
     },
     {
       "path": "/images/craftsmanship/process-shaping.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 304,
+      "height": 203,
       "usage": "craft",
       "motif": {
         "kind": "tools",
@@ -2846,8 +2846,8 @@
     },
     {
       "path": "/images/craftsmanship/process-sketching.webp",
-      "width": 1200,
-      "height": 800,
+      "width": 267,
+      "height": 178,
       "usage": "craft",
       "motif": {
         "kind": "sketch",
@@ -2859,8 +2859,8 @@
     },
     {
       "path": "/images/diamond/diamond-4cs.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 345,
+      "height": 414,
       "usage": "gallery",
       "motif": {
         "kind": "gem",
@@ -2874,8 +2874,8 @@
     },
     {
       "path": "/images/diamond/diamond-intro-loupe.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 287,
+      "height": 215,
       "usage": "about",
       "motif": {
         "kind": "gem",
@@ -2888,8 +2888,8 @@
     },
     {
       "path": "/images/diamond/diamond-intro-main.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 522,
+      "height": 392,
       "usage": "about",
       "motif": {
         "kind": "necklace",
@@ -2903,8 +2903,8 @@
     },
     {
       "path": "/images/diamond/diamond-signature-feature.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 587,
+      "height": 440,
       "usage": "about",
       "motif": {
         "kind": "bracelet",
@@ -2919,8 +2919,8 @@
     },
     {
       "path": "/images/earrings/arc-gold-hoops-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 472,
+      "height": 472,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -2935,8 +2935,8 @@
     },
     {
       "path": "/images/earrings/arc-gold-hoops-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 398,
+      "height": 398,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -2951,8 +2951,8 @@
     },
     {
       "path": "/images/earrings/arc-gold-hoops-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 510,
+      "height": 510,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -2967,8 +2967,8 @@
     },
     {
       "path": "/images/earrings/arc-gold-hoops-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 373,
+      "height": 373,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -2983,8 +2983,8 @@
     },
     {
       "path": "/images/earrings/arc-gold-hoops.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 468,
+      "height": 468,
       "usage": "product",
       "motif": {
         "kind": "earring",
@@ -2998,8 +2998,8 @@
     },
     {
       "path": "/images/earrings/celeste-emerald-chandeliers-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 350,
+      "height": 350,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3014,8 +3014,8 @@
     },
     {
       "path": "/images/earrings/celeste-emerald-chandeliers-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 650,
+      "height": 650,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3030,8 +3030,8 @@
     },
     {
       "path": "/images/earrings/celeste-emerald-chandeliers-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 526,
+      "height": 526,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3046,8 +3046,8 @@
     },
     {
       "path": "/images/earrings/celeste-emerald-chandeliers-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 398,
+      "height": 398,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3062,8 +3062,8 @@
     },
     {
       "path": "/images/earrings/celeste-emerald-chandeliers.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 365,
+      "height": 365,
       "usage": "product",
       "motif": {
         "kind": "earring",
@@ -3077,8 +3077,8 @@
     },
     {
       "path": "/images/earrings/devika-temple-jhumkas-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 194,
+      "height": 194,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3093,8 +3093,8 @@
     },
     {
       "path": "/images/earrings/devika-temple-jhumkas-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 323,
+      "height": 323,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3109,8 +3109,8 @@
     },
     {
       "path": "/images/earrings/devika-temple-jhumkas-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 292,
+      "height": 292,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3125,8 +3125,8 @@
     },
     {
       "path": "/images/earrings/devika-temple-jhumkas-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 315,
+      "height": 315,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3141,8 +3141,8 @@
     },
     {
       "path": "/images/earrings/devika-temple-jhumkas.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 308,
+      "height": 308,
       "usage": "product",
       "motif": {
         "kind": "earring",
@@ -3156,8 +3156,8 @@
     },
     {
       "path": "/images/earrings/earrings-drops.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 312,
+      "height": 390,
       "usage": "category",
       "motif": {
         "folder": "earrings",
@@ -3172,8 +3172,8 @@
     },
     {
       "path": "/images/earrings/earrings-hoops.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 241,
+      "height": 301,
       "usage": "category",
       "motif": {
         "folder": "earrings",
@@ -3188,8 +3188,8 @@
     },
     {
       "path": "/images/earrings/earrings-jhumkas.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 219,
+      "height": 274,
       "usage": "category",
       "motif": {
         "folder": "earrings",
@@ -3204,8 +3204,8 @@
     },
     {
       "path": "/images/earrings/earrings-statement.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 423,
+      "height": 529,
       "usage": "category",
       "motif": {
         "folder": "earrings",
@@ -3220,8 +3220,8 @@
     },
     {
       "path": "/images/earrings/earrings-studs.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 479,
+      "height": 599,
       "usage": "category",
       "motif": {
         "folder": "earrings",
@@ -3236,8 +3236,8 @@
     },
     {
       "path": "/images/earrings/mehr-ruby-drop-earrings-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 354,
+      "height": 354,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3252,8 +3252,8 @@
     },
     {
       "path": "/images/earrings/mehr-ruby-drop-earrings-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 581,
+      "height": 581,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3268,8 +3268,8 @@
     },
     {
       "path": "/images/earrings/mehr-ruby-drop-earrings-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 248,
+      "height": 248,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3284,8 +3284,8 @@
     },
     {
       "path": "/images/earrings/mehr-ruby-drop-earrings-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 472,
+      "height": 472,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3300,8 +3300,8 @@
     },
     {
       "path": "/images/earrings/mehr-ruby-drop-earrings.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 493,
+      "height": 493,
       "usage": "product",
       "motif": {
         "kind": "earring",
@@ -3315,8 +3315,8 @@
     },
     {
       "path": "/images/earrings/noor-kundan-chandbalis-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 510,
+      "height": 510,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3331,8 +3331,8 @@
     },
     {
       "path": "/images/earrings/noor-kundan-chandbalis-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 373,
+      "height": 373,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3347,8 +3347,8 @@
     },
     {
       "path": "/images/earrings/noor-kundan-chandbalis-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 383,
+      "height": 383,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3363,8 +3363,8 @@
     },
     {
       "path": "/images/earrings/noor-kundan-chandbalis-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 350,
+      "height": 350,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3379,8 +3379,8 @@
     },
     {
       "path": "/images/earrings/noor-kundan-chandbalis.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 760,
+      "height": 760,
       "usage": "product",
       "motif": {
         "kind": "earring",
@@ -3394,8 +3394,8 @@
     },
     {
       "path": "/images/earrings/perle-silver-drops-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 526,
+      "height": 526,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3410,8 +3410,8 @@
     },
     {
       "path": "/images/earrings/perle-silver-drops-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 398,
+      "height": 398,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3426,8 +3426,8 @@
     },
     {
       "path": "/images/earrings/perle-silver-drops-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 298,
+      "height": 298,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3442,8 +3442,8 @@
     },
     {
       "path": "/images/earrings/perle-silver-drops-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 194,
+      "height": 194,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3458,8 +3458,8 @@
     },
     {
       "path": "/images/earrings/perle-silver-drops.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 396,
+      "height": 396,
       "usage": "product",
       "motif": {
         "kind": "earring",
@@ -3473,8 +3473,8 @@
     },
     {
       "path": "/images/earrings/solene-diamond-studs-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 292,
+      "height": 292,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3489,8 +3489,8 @@
     },
     {
       "path": "/images/earrings/solene-diamond-studs-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 315,
+      "height": 315,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3505,8 +3505,8 @@
     },
     {
       "path": "/images/earrings/solene-diamond-studs-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 260,
+      "height": 260,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3521,8 +3521,8 @@
     },
     {
       "path": "/images/earrings/solene-diamond-studs-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 269,
+      "height": 269,
       "usage": "detail",
       "motif": {
         "kind": "earring",
@@ -3537,8 +3537,8 @@
     },
     {
       "path": "/images/earrings/solene-diamond-studs.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 267,
+      "height": 267,
       "usage": "product",
       "motif": {
         "kind": "earring",
@@ -3552,8 +3552,8 @@
     },
     {
       "path": "/images/engagement/engagement-couple.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 608,
+      "height": 760,
       "usage": "category",
       "motif": {
         "folder": "engagement",
@@ -3568,8 +3568,8 @@
     },
     {
       "path": "/images/engagement/engagement-diamond.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 608,
+      "height": 760,
       "usage": "category",
       "motif": {
         "folder": "engagement",
@@ -3584,8 +3584,8 @@
     },
     {
       "path": "/images/engagement/engagement-solitaire.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 350,
+      "height": 438,
       "usage": "category",
       "motif": {
         "folder": "engagement",
@@ -3600,8 +3600,8 @@
     },
     {
       "path": "/images/engagement/proposal-dinner.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 279,
+      "height": 335,
       "usage": "gallery",
       "motif": {
         "kind": "ring",
@@ -3615,8 +3615,8 @@
     },
     {
       "path": "/images/engagement/proposal-flowers.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 558,
+      "height": 670,
       "usage": "gallery",
       "motif": {
         "kind": "ring",
@@ -3630,8 +3630,8 @@
     },
     {
       "path": "/images/engagement/proposal-sunset.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 389,
+      "height": 467,
       "usage": "gallery",
       "motif": {
         "kind": "box",
@@ -3644,8 +3644,8 @@
     },
     {
       "path": "/images/engagement/proposal-together.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 295,
+      "height": 354,
       "usage": "gallery",
       "motif": {
         "kind": "ring",
@@ -3659,8 +3659,8 @@
     },
     {
       "path": "/images/gallery/artisan-1.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 197,
+      "height": 236,
       "usage": "gallery",
       "motif": {
         "kind": "artisan",
@@ -3673,8 +3673,8 @@
     },
     {
       "path": "/images/gallery/artisan-2.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 165,
+      "height": 124,
       "usage": "galleryWide",
       "motif": {
         "kind": "tools",
@@ -3686,8 +3686,8 @@
     },
     {
       "path": "/images/gallery/artisan-3.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 298,
+      "height": 358,
       "usage": "gallery",
       "motif": {
         "kind": "gems",
@@ -3700,8 +3700,8 @@
     },
     {
       "path": "/images/gallery/artisan-4.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 211,
+      "height": 158,
       "usage": "galleryWide",
       "motif": {
         "kind": "sketch",
@@ -3713,8 +3713,8 @@
     },
     {
       "path": "/images/gallery/artisan-5.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 220,
+      "height": 264,
       "usage": "gallery",
       "motif": {
         "kind": "artisan",
@@ -3727,8 +3727,8 @@
     },
     {
       "path": "/images/gallery/artisan-6.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 176,
+      "height": 211,
       "usage": "gallery",
       "motif": {
         "kind": "tools",
@@ -3740,8 +3740,8 @@
     },
     {
       "path": "/images/gallery/bridal-gallery-nath.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 760,
+      "height": 570,
       "usage": "galleryWide",
       "motif": {
         "kind": "earring",
@@ -3755,8 +3755,8 @@
     },
     {
       "path": "/images/gallery/bridal-gallery-tikka.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 330,
+      "height": 396,
       "usage": "gallery",
       "motif": {
         "kind": "pendant",
@@ -3770,8 +3770,8 @@
     },
     {
       "path": "/images/gallery/craft-gallery-1.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 251,
+      "height": 301,
       "usage": "gallery",
       "motif": {
         "kind": "artisan",
@@ -3784,8 +3784,8 @@
     },
     {
       "path": "/images/gallery/craft-gallery-2.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 322,
+      "height": 241,
       "usage": "galleryWide",
       "motif": {
         "kind": "tools",
@@ -3797,8 +3797,8 @@
     },
     {
       "path": "/images/gallery/craft-gallery-3.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 282,
+      "height": 338,
       "usage": "gallery",
       "motif": {
         "kind": "gem",
@@ -3811,8 +3811,8 @@
     },
     {
       "path": "/images/gallery/craft-gallery-4.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 287,
+      "height": 215,
       "usage": "galleryWide",
       "motif": {
         "kind": "sketch",
@@ -3824,8 +3824,8 @@
     },
     {
       "path": "/images/gallery/craft-gallery-5.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 218,
+      "height": 262,
       "usage": "gallery",
       "motif": {
         "kind": "gem",
@@ -3838,8 +3838,8 @@
     },
     {
       "path": "/images/gallery/craft-gallery-6.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 164,
+      "height": 197,
       "usage": "gallery",
       "motif": {
         "kind": "artisan",
@@ -3852,8 +3852,8 @@
     },
     {
       "path": "/images/gallery/gallery-bridal-box.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 257,
+      "height": 193,
       "usage": "galleryWide",
       "motif": {
         "kind": "box",
@@ -3866,8 +3866,8 @@
     },
     {
       "path": "/images/gallery/gallery-bridal-choker.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 171,
+      "height": 205,
       "usage": "gallery",
       "motif": {
         "kind": "bust",
@@ -3881,8 +3881,8 @@
     },
     {
       "path": "/images/gallery/gallery-bridal-hands.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 333,
+      "height": 400,
       "usage": "gallery",
       "motif": {
         "kind": "bangle",
@@ -3896,8 +3896,8 @@
     },
     {
       "path": "/images/gallery/gallery-bridal-portrait.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 287,
+      "height": 344,
       "usage": "gallery",
       "motif": {
         "kind": "bust",
@@ -3911,8 +3911,8 @@
     },
     {
       "path": "/images/gallery/gallery-bridal-set.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 206,
+      "height": 154,
       "usage": "galleryWide",
       "motif": {
         "kind": "flatlay",
@@ -3925,8 +3925,8 @@
     },
     {
       "path": "/images/gallery/gallery-diamond-earrings.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 475,
+      "height": 570,
       "usage": "gallery",
       "motif": {
         "kind": "earring",
@@ -3940,8 +3940,8 @@
     },
     {
       "path": "/images/gallery/gallery-diamond-pendant.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 485,
+      "height": 582,
       "usage": "gallery",
       "motif": {
         "kind": "pendant",
@@ -3955,8 +3955,8 @@
     },
     {
       "path": "/images/gallery/gallery-diamond-riviere.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 406,
+      "height": 487,
       "usage": "gallery",
       "motif": {
         "kind": "necklace",
@@ -3970,8 +3970,8 @@
     },
     {
       "path": "/images/gallery/gallery-diamond-solitaire.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 555,
+      "height": 416,
       "usage": "galleryWide",
       "motif": {
         "kind": "ring",
@@ -3985,8 +3985,8 @@
     },
     {
       "path": "/images/gallery/gallery-diamond-tennis.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 352,
+      "height": 422,
       "usage": "gallery",
       "motif": {
         "kind": "bracelet",
@@ -4000,8 +4000,8 @@
     },
     {
       "path": "/images/gallery/gallery-gold-bangles.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 283,
+      "height": 212,
       "usage": "galleryWide",
       "motif": {
         "kind": "bangle",
@@ -4015,8 +4015,8 @@
     },
     {
       "path": "/images/gallery/gallery-gold-chain.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 555,
+      "height": 416,
       "usage": "galleryWide",
       "motif": {
         "kind": "bracelet",
@@ -4030,8 +4030,8 @@
     },
     {
       "path": "/images/gallery/gallery-gold-haar.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 633,
+      "height": 760,
       "usage": "gallery",
       "motif": {
         "kind": "necklace",
@@ -4045,8 +4045,8 @@
     },
     {
       "path": "/images/gallery/gallery-gold-hoops.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 451,
+      "height": 541,
       "usage": "gallery",
       "motif": {
         "kind": "earring",
@@ -4060,8 +4060,8 @@
     },
     {
       "path": "/images/gallery/gallery-gold-pendant.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 315,
+      "height": 378,
       "usage": "gallery",
       "motif": {
         "kind": "pendant",
@@ -4075,8 +4075,8 @@
     },
     {
       "path": "/images/gallery/gallery-gold-ring.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 361,
+      "height": 433,
       "usage": "gallery",
       "motif": {
         "kind": "ring",
@@ -4090,8 +4090,8 @@
     },
     {
       "path": "/images/gallery/gallery-traditional-chandbali.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 174,
+      "height": 209,
       "usage": "gallery",
       "motif": {
         "kind": "earring",
@@ -4105,8 +4105,8 @@
     },
     {
       "path": "/images/gallery/gallery-traditional-jhumkas.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 186,
+      "height": 223,
       "usage": "gallery",
       "motif": {
         "kind": "earring",
@@ -4120,8 +4120,8 @@
     },
     {
       "path": "/images/gallery/gallery-traditional-polki.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 256,
+      "height": 307,
       "usage": "gallery",
       "motif": {
         "kind": "necklace",
@@ -4135,8 +4135,8 @@
     },
     {
       "path": "/images/gallery/gallery-traditional-temple.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 210,
+      "height": 252,
       "usage": "gallery",
       "motif": {
         "kind": "necklace",
@@ -4150,8 +4150,8 @@
     },
     {
       "path": "/images/gallery/signature-gallery-1.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 391,
+      "height": 469,
       "usage": "gallery",
       "motif": {
         "kind": "necklace",
@@ -4165,8 +4165,8 @@
     },
     {
       "path": "/images/gallery/signature-gallery-2.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 534,
+      "height": 400,
       "usage": "galleryWide",
       "motif": {
         "kind": "ring",
@@ -4180,8 +4180,8 @@
     },
     {
       "path": "/images/gallery/signature-gallery-3.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 184,
+      "height": 221,
       "usage": "gallery",
       "motif": {
         "kind": "earring",
@@ -4195,8 +4195,8 @@
     },
     {
       "path": "/images/gallery/signature-gallery-4.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 268,
+      "height": 201,
       "usage": "galleryWide",
       "motif": {
         "kind": "bracelet",
@@ -4210,8 +4210,8 @@
     },
     {
       "path": "/images/gallery/signature-gallery-5.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 473,
+      "height": 568,
       "usage": "gallery",
       "motif": {
         "kind": "pendant",
@@ -4225,8 +4225,8 @@
     },
     {
       "path": "/images/gallery/signature-gallery-6.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 235,
+      "height": 282,
       "usage": "gallery",
       "motif": {
         "kind": "bangle",
@@ -4240,8 +4240,8 @@
     },
     {
       "path": "/images/gold/gold-bangles.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 297,
+      "height": 371,
       "usage": "category",
       "motif": {
         "folder": "gold",
@@ -4256,8 +4256,8 @@
     },
     {
       "path": "/images/gold/gold-earrings.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 423,
+      "height": 529,
       "usage": "category",
       "motif": {
         "folder": "gold",
@@ -4272,8 +4272,8 @@
     },
     {
       "path": "/images/gold/gold-intro-detail.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 760,
+      "height": 570,
       "usage": "about",
       "motif": {
         "kind": "earring",
@@ -4288,8 +4288,8 @@
     },
     {
       "path": "/images/gold/gold-intro-main.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 336,
+      "height": 252,
       "usage": "about",
       "motif": {
         "kind": "bangle",
@@ -4303,8 +4303,8 @@
     },
     {
       "path": "/images/gold/gold-necklaces.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 503,
+      "height": 629,
       "usage": "category",
       "motif": {
         "folder": "gold",
@@ -4319,8 +4319,8 @@
     },
     {
       "path": "/images/gold/gold-rings.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 407,
+      "height": 509,
       "usage": "category",
       "motif": {
         "folder": "gold",
@@ -4335,8 +4335,8 @@
     },
     {
       "path": "/images/hero/hero-bridal-gold.webp",
-      "width": 1920,
-      "height": 1080,
+      "width": 897,
+      "height": 505,
       "usage": "hero",
       "motif": {
         "kind": "bust",
@@ -4351,8 +4351,8 @@
     },
     {
       "path": "/images/hero/hero-diamond-brilliance.webp",
-      "width": 1920,
-      "height": 1080,
+      "width": 1440,
+      "height": 810,
       "usage": "hero",
       "motif": {
         "kind": "bust",
@@ -4367,8 +4367,8 @@
     },
     {
       "path": "/images/hero/hero-heritage-polki.webp",
-      "width": 1920,
-      "height": 1080,
+      "width": 796,
+      "height": 448,
       "usage": "hero",
       "motif": {
         "kind": "bust",
@@ -4383,8 +4383,8 @@
     },
     {
       "path": "/images/hero/hero-signature-emerald.webp",
-      "width": 1920,
-      "height": 1080,
+      "width": 1440,
+      "height": 810,
       "usage": "hero",
       "motif": {
         "kind": "bust",
@@ -4399,8 +4399,8 @@
     },
     {
       "path": "/images/necklaces/aura-layered-silver-necklace-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 329,
+      "height": 329,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4415,8 +4415,8 @@
     },
     {
       "path": "/images/necklaces/aura-layered-silver-necklace-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 301,
+      "height": 301,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4431,8 +4431,8 @@
     },
     {
       "path": "/images/necklaces/aura-layered-silver-necklace-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 336,
+      "height": 336,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4447,8 +4447,8 @@
     },
     {
       "path": "/images/necklaces/aura-layered-silver-necklace-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 231,
+      "height": 231,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4463,8 +4463,8 @@
     },
     {
       "path": "/images/necklaces/aura-layered-silver-necklace.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 300,
+      "height": 300,
       "usage": "product",
       "motif": {
         "kind": "necklace",
@@ -4478,8 +4478,8 @@
     },
     {
       "path": "/images/necklaces/emeraude-statement-necklace-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 285,
+      "height": 285,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4494,8 +4494,8 @@
     },
     {
       "path": "/images/necklaces/emeraude-statement-necklace-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 308,
+      "height": 308,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4510,8 +4510,8 @@
     },
     {
       "path": "/images/necklaces/emeraude-statement-necklace-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 333,
+      "height": 333,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4526,8 +4526,8 @@
     },
     {
       "path": "/images/necklaces/emeraude-statement-necklace-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 337,
+      "height": 337,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4542,8 +4542,8 @@
     },
     {
       "path": "/images/necklaces/emeraude-statement-necklace.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 291,
+      "height": 291,
       "usage": "product",
       "motif": {
         "kind": "necklace",
@@ -4557,8 +4557,8 @@
     },
     {
       "path": "/images/necklaces/lakshmi-temple-haar-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 650,
+      "height": 650,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4573,8 +4573,8 @@
     },
     {
       "path": "/images/necklaces/lakshmi-temple-haar-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 333,
+      "height": 333,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4589,8 +4589,8 @@
     },
     {
       "path": "/images/necklaces/lakshmi-temple-haar-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 271,
+      "height": 271,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4605,8 +4605,8 @@
     },
     {
       "path": "/images/necklaces/lakshmi-temple-haar-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 241,
+      "height": 241,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4621,8 +4621,8 @@
     },
     {
       "path": "/images/necklaces/lakshmi-temple-haar.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 233,
+      "height": 233,
       "usage": "product",
       "motif": {
         "kind": "necklace",
@@ -4636,8 +4636,8 @@
     },
     {
       "path": "/images/necklaces/linea-platinum-necklace-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 358,
+      "height": 358,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4652,8 +4652,8 @@
     },
     {
       "path": "/images/necklaces/linea-platinum-necklace-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 545,
+      "height": 545,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4668,8 +4668,8 @@
     },
     {
       "path": "/images/necklaces/linea-platinum-necklace-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 362,
+      "height": 362,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4684,8 +4684,8 @@
     },
     {
       "path": "/images/necklaces/linea-platinum-necklace-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 183,
+      "height": 183,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4700,8 +4700,8 @@
     },
     {
       "path": "/images/necklaces/linea-platinum-necklace.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 480,
+      "height": 480,
       "usage": "product",
       "motif": {
         "kind": "necklace",
@@ -4715,8 +4715,8 @@
     },
     {
       "path": "/images/necklaces/maharani-gold-necklace-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 472,
+      "height": 472,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4731,8 +4731,8 @@
     },
     {
       "path": "/images/necklaces/maharani-gold-necklace-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 298,
+      "height": 298,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4747,8 +4747,8 @@
     },
     {
       "path": "/images/necklaces/maharani-gold-necklace-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 329,
+      "height": 329,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4763,8 +4763,8 @@
     },
     {
       "path": "/images/necklaces/maharani-gold-necklace-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 301,
+      "height": 301,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4779,8 +4779,8 @@
     },
     {
       "path": "/images/necklaces/maharani-gold-necklace.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 395,
+      "height": 395,
       "usage": "product",
       "motif": {
         "kind": "necklace",
@@ -4794,8 +4794,8 @@
     },
     {
       "path": "/images/necklaces/necklaces-choker.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 276,
+      "height": 345,
       "usage": "category",
       "motif": {
         "folder": "necklaces",
@@ -4810,8 +4810,8 @@
     },
     {
       "path": "/images/necklaces/necklaces-diamond.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 265,
+      "height": 331,
       "usage": "category",
       "motif": {
         "folder": "necklaces",
@@ -4826,8 +4826,8 @@
     },
     {
       "path": "/images/necklaces/necklaces-gold.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 312,
+      "height": 390,
       "usage": "category",
       "motif": {
         "folder": "necklaces",
@@ -4842,8 +4842,8 @@
     },
     {
       "path": "/images/necklaces/necklaces-statement.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 360,
+      "height": 450,
       "usage": "category",
       "motif": {
         "folder": "necklaces",
@@ -4858,8 +4858,8 @@
     },
     {
       "path": "/images/necklaces/necklaces-traditional.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 239,
+      "height": 299,
       "usage": "category",
       "motif": {
         "folder": "necklaces",
@@ -4874,8 +4874,8 @@
     },
     {
       "path": "/images/necklaces/riviere-diamond-necklace-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 333,
+      "height": 333,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4890,8 +4890,8 @@
     },
     {
       "path": "/images/necklaces/riviere-diamond-necklace-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 337,
+      "height": 337,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4906,8 +4906,8 @@
     },
     {
       "path": "/images/necklaces/riviere-diamond-necklace-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 244,
+      "height": 244,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4922,8 +4922,8 @@
     },
     {
       "path": "/images/necklaces/riviere-diamond-necklace-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 650,
+      "height": 650,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -4938,8 +4938,8 @@
     },
     {
       "path": "/images/necklaces/riviere-diamond-necklace.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 394,
+      "height": 394,
       "usage": "product",
       "motif": {
         "kind": "necklace",
@@ -4953,8 +4953,8 @@
     },
     {
       "path": "/images/necklaces/styling-choker.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 205,
+      "height": 246,
       "usage": "gallery",
       "motif": {
         "kind": "bust",
@@ -4968,8 +4968,8 @@
     },
     {
       "path": "/images/necklaces/styling-haar.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 429,
+      "height": 515,
       "usage": "gallery",
       "motif": {
         "kind": "bust",
@@ -4983,8 +4983,8 @@
     },
     {
       "path": "/images/necklaces/styling-layered.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 227,
+      "height": 272,
       "usage": "gallery",
       "motif": {
         "kind": "bust",
@@ -4998,8 +4998,8 @@
     },
     {
       "path": "/images/necklaces/styling-riviere.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 264,
+      "height": 317,
       "usage": "gallery",
       "motif": {
         "kind": "bust",
@@ -5013,8 +5013,8 @@
     },
     {
       "path": "/images/necklaces/zoya-polki-choker-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 271,
+      "height": 271,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -5029,8 +5029,8 @@
     },
     {
       "path": "/images/necklaces/zoya-polki-choker-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 241,
+      "height": 241,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -5045,8 +5045,8 @@
     },
     {
       "path": "/images/necklaces/zoya-polki-choker-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 193,
+      "height": 193,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -5061,8 +5061,8 @@
     },
     {
       "path": "/images/necklaces/zoya-polki-choker-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 358,
+      "height": 358,
       "usage": "detail",
       "motif": {
         "kind": "necklace",
@@ -5077,8 +5077,8 @@
     },
     {
       "path": "/images/necklaces/zoya-polki-choker.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 666,
+      "height": 666,
       "usage": "product",
       "motif": {
         "kind": "necklace",
@@ -5092,8 +5092,8 @@
     },
     {
       "path": "/images/pendants/amour-ruby-pendant-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 223,
+      "height": 223,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5108,8 +5108,8 @@
     },
     {
       "path": "/images/pendants/amour-ruby-pendant-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 346,
+      "height": 346,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5124,8 +5124,8 @@
     },
     {
       "path": "/images/pendants/amour-ruby-pendant-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 469,
+      "height": 469,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5140,8 +5140,8 @@
     },
     {
       "path": "/images/pendants/amour-ruby-pendant-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 503,
+      "height": 503,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5156,8 +5156,8 @@
     },
     {
       "path": "/images/pendants/amour-ruby-pendant.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 246,
+      "height": 246,
       "usage": "product",
       "motif": {
         "kind": "pendant",
@@ -5171,8 +5171,8 @@
     },
     {
       "path": "/images/pendants/axis-platinum-pendant-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 428,
+      "height": 428,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5187,8 +5187,8 @@
     },
     {
       "path": "/images/pendants/axis-platinum-pendant-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 545,
+      "height": 545,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5203,8 +5203,8 @@
     },
     {
       "path": "/images/pendants/axis-platinum-pendant-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 328,
+      "height": 328,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5219,8 +5219,8 @@
     },
     {
       "path": "/images/pendants/axis-platinum-pendant-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 493,
+      "height": 493,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5235,8 +5235,8 @@
     },
     {
       "path": "/images/pendants/axis-platinum-pendant.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 454,
+      "height": 454,
       "usage": "product",
       "motif": {
         "kind": "pendant",
@@ -5250,8 +5250,8 @@
     },
     {
       "path": "/images/pendants/crescent-silver-pendant-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 266,
+      "height": 266,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5266,8 +5266,8 @@
     },
     {
       "path": "/images/pendants/crescent-silver-pendant-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 485,
+      "height": 485,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5282,8 +5282,8 @@
     },
     {
       "path": "/images/pendants/crescent-silver-pendant-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 337,
+      "height": 337,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5298,8 +5298,8 @@
     },
     {
       "path": "/images/pendants/crescent-silver-pendant-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 244,
+      "height": 244,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5314,8 +5314,8 @@
     },
     {
       "path": "/images/pendants/crescent-silver-pendant.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 666,
+      "height": 666,
       "usage": "product",
       "motif": {
         "kind": "pendant",
@@ -5329,8 +5329,8 @@
     },
     {
       "path": "/images/pendants/kamal-gold-pendant-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 223,
+      "height": 223,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5345,8 +5345,8 @@
     },
     {
       "path": "/images/pendants/kamal-gold-pendant-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 346,
+      "height": 346,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5361,8 +5361,8 @@
     },
     {
       "path": "/images/pendants/kamal-gold-pendant-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 469,
+      "height": 469,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5377,8 +5377,8 @@
     },
     {
       "path": "/images/pendants/kamal-gold-pendant-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 503,
+      "height": 503,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5393,8 +5393,8 @@
     },
     {
       "path": "/images/pendants/kamal-gold-pendant.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 246,
+      "height": 246,
       "usage": "product",
       "motif": {
         "kind": "pendant",
@@ -5408,8 +5408,8 @@
     },
     {
       "path": "/images/pendants/larme-diamond-pendant-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 328,
+      "height": 328,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5424,8 +5424,8 @@
     },
     {
       "path": "/images/pendants/larme-diamond-pendant-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 493,
+      "height": 493,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5440,8 +5440,8 @@
     },
     {
       "path": "/images/pendants/larme-diamond-pendant-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 361,
+      "height": 361,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5456,8 +5456,8 @@
     },
     {
       "path": "/images/pendants/larme-diamond-pendant-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 428,
+      "height": 428,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5472,8 +5472,8 @@
     },
     {
       "path": "/images/pendants/larme-diamond-pendant.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 344,
+      "height": 344,
       "usage": "product",
       "motif": {
         "kind": "pendant",
@@ -5487,8 +5487,8 @@
     },
     {
       "path": "/images/pendants/pendants-diamond.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 478,
+      "height": 598,
       "usage": "category",
       "motif": {
         "folder": "pendants",
@@ -5503,8 +5503,8 @@
     },
     {
       "path": "/images/pendants/pendants-everyday.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 573,
+      "height": 716,
       "usage": "category",
       "motif": {
         "folder": "pendants",
@@ -5519,8 +5519,8 @@
     },
     {
       "path": "/images/pendants/pendants-gemstone.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 372,
+      "height": 465,
       "usage": "category",
       "motif": {
         "folder": "pendants",
@@ -5535,8 +5535,8 @@
     },
     {
       "path": "/images/pendants/pendants-gold.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 278,
+      "height": 348,
       "usage": "category",
       "motif": {
         "folder": "pendants",
@@ -5551,8 +5551,8 @@
     },
     {
       "path": "/images/pendants/verde-emerald-pendant-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 545,
+      "height": 545,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5567,8 +5567,8 @@
     },
     {
       "path": "/images/pendants/verde-emerald-pendant-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 428,
+      "height": 428,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5583,8 +5583,8 @@
     },
     {
       "path": "/images/pendants/verde-emerald-pendant-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 545,
+      "height": 545,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5599,8 +5599,8 @@
     },
     {
       "path": "/images/pendants/verde-emerald-pendant-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 223,
+      "height": 223,
       "usage": "detail",
       "motif": {
         "kind": "pendant",
@@ -5615,8 +5615,8 @@
     },
     {
       "path": "/images/pendants/verde-emerald-pendant.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 423,
+      "height": 423,
       "usage": "product",
       "motif": {
         "kind": "pendant",
@@ -5630,8 +5630,8 @@
     },
     {
       "path": "/images/platinum/platinum-intro-detail.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 760,
+      "height": 570,
       "usage": "about",
       "motif": {
         "kind": "pendant",
@@ -5645,8 +5645,8 @@
     },
     {
       "path": "/images/platinum/platinum-intro-main.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 291,
+      "height": 218,
       "usage": "about",
       "motif": {
         "kind": "bracelet",
@@ -5660,8 +5660,8 @@
     },
     {
       "path": "/images/platinum/platinum-material.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 345,
+      "height": 414,
       "usage": "gallery",
       "motif": {
         "kind": "ring",
@@ -5676,8 +5676,8 @@
     },
     {
       "path": "/images/rings/aurelia-twisted-band-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 313,
+      "height": 313,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5692,8 +5692,8 @@
     },
     {
       "path": "/images/rings/aurelia-twisted-band-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 411,
+      "height": 411,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5708,8 +5708,8 @@
     },
     {
       "path": "/images/rings/aurelia-twisted-band-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 518,
+      "height": 518,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5724,8 +5724,8 @@
     },
     {
       "path": "/images/rings/aurelia-twisted-band-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 288,
+      "height": 288,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5740,8 +5740,8 @@
     },
     {
       "path": "/images/rings/aurelia-twisted-band.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 705,
+      "height": 705,
       "usage": "product",
       "motif": {
         "kind": "ring",
@@ -5755,8 +5755,8 @@
     },
     {
       "path": "/images/rings/eternal-vow-couple-bands-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 306,
+      "height": 306,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5771,8 +5771,8 @@
     },
     {
       "path": "/images/rings/eternal-vow-couple-bands-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 358,
+      "height": 358,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5787,8 +5787,8 @@
     },
     {
       "path": "/images/rings/eternal-vow-couple-bands-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 395,
+      "height": 395,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5803,8 +5803,8 @@
     },
     {
       "path": "/images/rings/eternal-vow-couple-bands-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 456,
+      "height": 456,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5819,8 +5819,8 @@
     },
     {
       "path": "/images/rings/eternal-vow-couple-bands.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 760,
+      "height": 760,
       "usage": "product",
       "motif": {
         "kind": "ring",
@@ -5834,8 +5834,8 @@
     },
     {
       "path": "/images/rings/etoile-solitaire-ring-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 369,
+      "height": 369,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5850,8 +5850,8 @@
     },
     {
       "path": "/images/rings/etoile-solitaire-ring-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 650,
+      "height": 650,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5866,8 +5866,8 @@
     },
     {
       "path": "/images/rings/etoile-solitaire-ring-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 307,
+      "height": 307,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5882,8 +5882,8 @@
     },
     {
       "path": "/images/rings/etoile-solitaire-ring-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 452,
+      "height": 452,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5898,8 +5898,8 @@
     },
     {
       "path": "/images/rings/etoile-solitaire-ring.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 489,
+      "height": 489,
       "usage": "product",
       "motif": {
         "kind": "ring",
@@ -5913,8 +5913,8 @@
     },
     {
       "path": "/images/rings/lumiere-halo-ring-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 340,
+      "height": 340,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5929,8 +5929,8 @@
     },
     {
       "path": "/images/rings/lumiere-halo-ring-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 414,
+      "height": 414,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5945,8 +5945,8 @@
     },
     {
       "path": "/images/rings/lumiere-halo-ring-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 650,
+      "height": 650,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5961,8 +5961,8 @@
     },
     {
       "path": "/images/rings/lumiere-halo-ring-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 382,
+      "height": 382,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -5977,8 +5977,8 @@
     },
     {
       "path": "/images/rings/lumiere-halo-ring.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 413,
+      "height": 413,
       "usage": "product",
       "motif": {
         "kind": "ring",
@@ -5992,8 +5992,8 @@
     },
     {
       "path": "/images/rings/luna-silver-stacking-rings-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 353,
+      "height": 353,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -6008,8 +6008,8 @@
     },
     {
       "path": "/images/rings/luna-silver-stacking-rings-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 411,
+      "height": 411,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -6024,8 +6024,8 @@
     },
     {
       "path": "/images/rings/luna-silver-stacking-rings-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 362,
+      "height": 362,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -6040,8 +6040,8 @@
     },
     {
       "path": "/images/rings/luna-silver-stacking-rings-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 318,
+      "height": 318,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -6056,8 +6056,8 @@
     },
     {
       "path": "/images/rings/luna-silver-stacking-rings.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 314,
+      "height": 314,
       "usage": "product",
       "motif": {
         "kind": "ring",
@@ -6071,8 +6071,8 @@
     },
     {
       "path": "/images/rings/rani-ruby-cocktail-ring-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 489,
+      "height": 489,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -6087,8 +6087,8 @@
     },
     {
       "path": "/images/rings/rani-ruby-cocktail-ring-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 313,
+      "height": 313,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -6103,8 +6103,8 @@
     },
     {
       "path": "/images/rings/rani-ruby-cocktail-ring-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 411,
+      "height": 411,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -6119,8 +6119,8 @@
     },
     {
       "path": "/images/rings/rani-ruby-cocktail-ring-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 518,
+      "height": 518,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -6135,8 +6135,8 @@
     },
     {
       "path": "/images/rings/rani-ruby-cocktail-ring.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 349,
+      "height": 349,
       "usage": "product",
       "motif": {
         "kind": "ring",
@@ -6150,8 +6150,8 @@
     },
     {
       "path": "/images/rings/rings-contemporary.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 534,
+      "height": 668,
       "usage": "category",
       "motif": {
         "folder": "rings",
@@ -6166,8 +6166,8 @@
     },
     {
       "path": "/images/rings/rings-diamond.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 608,
+      "height": 760,
       "usage": "category",
       "motif": {
         "folder": "rings",
@@ -6182,8 +6182,8 @@
     },
     {
       "path": "/images/rings/rings-engagement.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 608,
+      "height": 760,
       "usage": "category",
       "motif": {
         "folder": "rings",
@@ -6198,8 +6198,8 @@
     },
     {
       "path": "/images/rings/rings-gold.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 423,
+      "height": 529,
       "usage": "category",
       "motif": {
         "folder": "rings",
@@ -6214,8 +6214,8 @@
     },
     {
       "path": "/images/rings/verdana-emerald-ring-1.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 571,
+      "height": 571,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -6230,8 +6230,8 @@
     },
     {
       "path": "/images/rings/verdana-emerald-ring-2.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 358,
+      "height": 358,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -6246,8 +6246,8 @@
     },
     {
       "path": "/images/rings/verdana-emerald-ring-3.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 395,
+      "height": 395,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -6262,8 +6262,8 @@
     },
     {
       "path": "/images/rings/verdana-emerald-ring-4.webp",
-      "width": 1200,
-      "height": 1200,
+      "width": 650,
+      "height": 650,
       "usage": "detail",
       "motif": {
         "kind": "ring",
@@ -6278,8 +6278,8 @@
     },
     {
       "path": "/images/rings/verdana-emerald-ring.webp",
-      "width": 1000,
-      "height": 1000,
+      "width": 379,
+      "height": 379,
       "usage": "product",
       "motif": {
         "kind": "ring",
@@ -6293,8 +6293,8 @@
     },
     {
       "path": "/images/signature/signature-editorial-riviere.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 522,
+      "height": 392,
       "usage": "about",
       "motif": {
         "kind": "necklace",
@@ -6309,8 +6309,8 @@
     },
     {
       "path": "/images/signature/signature-feature-emerald.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 445,
+      "height": 334,
       "usage": "about",
       "motif": {
         "kind": "necklace",
@@ -6325,8 +6325,8 @@
     },
     {
       "path": "/images/signature/signature-inspiration.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 236,
+      "height": 283,
       "usage": "gallery",
       "motif": {
         "kind": "sketch",
@@ -6338,8 +6338,8 @@
     },
     {
       "path": "/images/signature/signature-viewing.webp",
-      "width": 1200,
-      "height": 900,
+      "width": 760,
+      "height": 570,
       "usage": "about",
       "motif": {
         "kind": "box",
@@ -6352,8 +6352,8 @@
     },
     {
       "path": "/images/silver/styling-cuff.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 358,
+      "height": 430,
       "usage": "gallery",
       "motif": {
         "kind": "bracelet",
@@ -6367,8 +6367,8 @@
     },
     {
       "path": "/images/silver/styling-layer.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 252,
+      "height": 302,
       "usage": "gallery",
       "motif": {
         "kind": "bust",
@@ -6382,8 +6382,8 @@
     },
     {
       "path": "/images/silver/styling-mix.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 483,
+      "height": 580,
       "usage": "gallery",
       "motif": {
         "kind": "earring",
@@ -6397,8 +6397,8 @@
     },
     {
       "path": "/images/silver/styling-stack.webp",
-      "width": 1000,
-      "height": 1200,
+      "width": 311,
+      "height": 373,
       "usage": "gallery",
       "motif": {
         "kind": "ring",
@@ -6412,8 +6412,8 @@
     },
     {
       "path": "/images/traditional/traditional-kundan.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 210,
+      "height": 262,
       "usage": "category",
       "motif": {
         "folder": "traditional",
@@ -6428,8 +6428,8 @@
     },
     {
       "path": "/images/traditional/traditional-polki.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 180,
+      "height": 225,
       "usage": "category",
       "motif": {
         "folder": "traditional",
@@ -6444,8 +6444,8 @@
     },
     {
       "path": "/images/traditional/traditional-temple.webp",
-      "width": 800,
-      "height": 1000,
+      "width": 216,
+      "height": 270,
       "usage": "category",
       "motif": {
         "folder": "traditional",
@@ -6457,6 +6457,41 @@
       },
       "alt": "Temple haar necklace on black",
       "prompt": "Temple haar necklace on black. deep black background with soft warm rim light. Photorealistic luxury jewellery photography, macro detailing, realistic gemstones, accurate metal textures, cinematic studio lighting, subtle golden reflections, elegant composition, premium editorial quality. No text, no watermark, no logo, no graphics. Aspect ratio 800:1000."
+    },
+    {
+      "path": "/images/testimonials/ananya.webp",
+      "width": 224,
+      "height": 224,
+      "usage": "testimonials",
+      "alt": "Illustrative portrait for the Ananya S. sample testimonial"
+    },
+    {
+      "path": "/images/testimonials/rohan-meera.webp",
+      "width": 224,
+      "height": 224,
+      "usage": "testimonials",
+      "alt": "Illustrative portrait for the Rohan & Meera sample testimonial"
+    },
+    {
+      "path": "/images/testimonials/kavya.webp",
+      "width": 224,
+      "height": 224,
+      "usage": "testimonials",
+      "alt": "Illustrative portrait for the Kavya R. sample testimonial"
+    },
+    {
+      "path": "/images/testimonials/ishita.webp",
+      "width": 224,
+      "height": 224,
+      "usage": "testimonials",
+      "alt": "Illustrative portrait for the Ishita M. sample testimonial"
+    },
+    {
+      "path": "/images/testimonials/arjun.webp",
+      "width": 224,
+      "height": 224,
+      "usage": "testimonials",
+      "alt": "Illustrative portrait for the Arjun P. sample testimonial"
     }
   ]
 }

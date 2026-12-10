@@ -1,6 +1,10 @@
 # Photo credits
 
-All photographs in public/images are from Unsplash (https://unsplash.com) under the Unsplash License, which allows free commercial use without attribution.
+The illustrative portraits in the sample testimonials were created with OpenAI image generation.
+
+The four homepage hero images, the craftsmanship, diamond and platinum banners, and the sketching, shaping, setting and polishing process images were created with OpenAI image generation.
+
+The stock photographs in public/images are from Unsplash (https://unsplash.com) under the Unsplash License, which allows free commercial use without attribution.
 They replace the earlier generated art plates. Each image file was cropped and resized from one of these originals:
 
 - https://images.unsplash.com/photo-1499899833954-5ecd9439d17f

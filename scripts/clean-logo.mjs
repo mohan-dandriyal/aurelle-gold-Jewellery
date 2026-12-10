@@ -38,6 +38,6 @@ const square = await sharp(buf)
   .extend({ top: 36, bottom: 36, left: 36, right: 36, background: { r: 0, g: 0, b: 0, alpha: 0 } })
   .png()
   .toBuffer();
-await sharp(square).flatten({ background: "#0c0906" }).png().toFile("src/app/icon.png");
-await sharp(square).flatten({ background: "#0c0906" }).resize(180, 180).png().toFile("src/app/apple-icon.png");
+await sharp(square).flatten({ background: "#0c0906" }).png().toFile("app/icon.png");
+await sharp(square).flatten({ background: "#0c0906" }).resize(180, 180).png().toFile("app/apple-icon.png");
 console.log("icons written");

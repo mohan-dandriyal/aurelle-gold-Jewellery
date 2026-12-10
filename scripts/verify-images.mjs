@@ -1,5 +1,5 @@
 /**
- * Verifies that every image referenced in src/data/template.json exists in /public
+ * Verifies that every image referenced in data/template.json exists in /public
  * and matches the dimensions recorded in public/images/image-manifest.json.
  * Usage: node scripts/verify-images.mjs
  */
@@ -8,7 +8,7 @@ import { join } from "node:path";
 import sharp from "sharp";
 
 const ROOT = process.cwd();
-const data = JSON.parse(readFileSync(join(ROOT, "src/data/template.json"), "utf8"));
+const data = JSON.parse(readFileSync(join(ROOT, "data/template.json"), "utf8"));
 const manifest = JSON.parse(readFileSync(join(ROOT, "public/images/image-manifest.json"), "utf8"));
 const expected = new Map(manifest.images.map((i) => [i.path, i]));
 
