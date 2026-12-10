@@ -1,0 +1,618 @@
+# Photo credits
+
+All photographs in public/images are from Unsplash (https://unsplash.com) under the Unsplash License, which allows free commercial use without attribution.
+They replace the earlier generated art plates. Each image file was cropped and resized from one of these originals:
+
+- https://images.unsplash.com/photo-1499899833954-5ecd9439d17f
+- https://images.unsplash.com/photo-1506630448388-4e683c67ddb0
+- https://images.unsplash.com/photo-1512163143273-bde0e3cc7407
+- https://images.unsplash.com/photo-1521133573892-e44906baee46
+- https://images.unsplash.com/photo-1535632066927-ab7c9ab60908
+- https://images.unsplash.com/photo-1543294001-f7cd5d7fb516
+- https://images.unsplash.com/photo-1551947391-249dcb8ed976
+- https://images.unsplash.com/photo-1559006864-38a01f201f95
+- https://images.unsplash.com/photo-1560427450-00fa9481f01e
+- https://images.unsplash.com/photo-1561828995-aa79a2db86dd
+- https://images.unsplash.com/photo-1569397288884-4d43d6738fbd
+- https://images.unsplash.com/photo-1570212773364-e30cd076539e
+- https://images.unsplash.com/photo-1573408301185-9146fe634ad0
+- https://images.unsplash.com/photo-1585506172580-9564a524231f
+- https://images.unsplash.com/photo-1585960622850-ed33c41d6418
+- https://images.unsplash.com/photo-1587271598589-3f91d0872f66
+- https://images.unsplash.com/photo-1588814096146-e7c56156f9f8
+- https://images.unsplash.com/photo-1589128777073-263566ae5e4d
+- https://images.unsplash.com/photo-1589674781759-c21c37956a44
+- https://images.unsplash.com/photo-1590166223826-12dee1677420
+- https://images.unsplash.com/photo-1594140700783-f9e70c7abc25
+- https://images.unsplash.com/photo-1597006354623-4cf80ed86522
+- https://images.unsplash.com/photo-1598560917505-59a3ad559071
+- https://images.unsplash.com/photo-1598560917807-1bae44bd2be8
+- https://images.unsplash.com/photo-1599643477877-530eb83abc8e
+- https://images.unsplash.com/photo-1600685890506-593fdf55949b
+- https://images.unsplash.com/photo-1600862754152-80a263dd564f
+- https://images.unsplash.com/photo-1601121141461-9d6647bca1ed
+- https://images.unsplash.com/photo-1602173574767-37ac01994b2a
+- https://images.unsplash.com/photo-1602752250055-5ebb552fc3ae
+- https://images.unsplash.com/photo-1603561591411-07134e71a2a9
+- https://images.unsplash.com/photo-1603561596973-8166e9e089d1
+- https://images.unsplash.com/photo-1605100804763-247f67b3557e
+- https://images.unsplash.com/photo-1605102809003-f6164c9b1665
+- https://images.unsplash.com/photo-1605884878538-6468614df578
+- https://images.unsplash.com/photo-1607703829739-c05b7beddf60
+- https://images.unsplash.com/photo-1610173826014-d131b02d69ca
+- https://images.unsplash.com/photo-1611598935678-c88dca238fce
+- https://images.unsplash.com/photo-1611955167811-4711904bb9f8
+- https://images.unsplash.com/photo-1613945407943-59cd755fd69e
+- https://images.unsplash.com/photo-1613966561243-c6959a886009
+- https://images.unsplash.com/photo-1617038220319-276d3cfab638
+- https://images.unsplash.com/photo-1617627143750-d86bc21e42bb
+- https://images.unsplash.com/photo-1617633150878-7df1d12a9a57
+- https://images.unsplash.com/photo-1619043518800-7f14be467dca
+- https://images.unsplash.com/photo-1619119069152-a2b331eb392a
+- https://images.unsplash.com/photo-1620656798579-1984d9e87df7
+- https://images.unsplash.com/photo-1621329109234-d7657d2f3846
+- https://images.unsplash.com/photo-1621939745912-aad97fd3a34d
+- https://images.unsplash.com/photo-1622398925373-3f91b1e275f5
+- https://images.unsplash.com/photo-1623321673989-830eff0fd59f
+- https://images.unsplash.com/photo-1624708530650-15863e927ed4
+- https://images.unsplash.com/photo-1628058494685-6c2f796ac24a
+- https://images.unsplash.com/photo-1628926379972-9843ad139a8c
+- https://images.unsplash.com/photo-1631982686092-e6561a853187
+- https://images.unsplash.com/photo-1631982690223-8aa4be0a2497
+- https://images.unsplash.com/photo-1633555234296-657a18d8b81a
+- https://images.unsplash.com/photo-1633810543462-77c4a3b13f07
+- https://images.unsplash.com/photo-1636103952204-0b738c225264
+- https://images.unsplash.com/photo-1638208170417-2464f9699df1
+- https://images.unsplash.com/photo-1639065643006-e217c4fee12e
+- https://images.unsplash.com/photo-1639755110737-a1f209704fed
+- https://images.unsplash.com/photo-1650389236412-e7413cbcf2fe
+- https://images.unsplash.com/photo-1650455221359-3aebf920bcc5
+- https://images.unsplash.com/photo-1652766540048-de0a878a3266
+- https://images.unsplash.com/photo-1653227907864-560dce4c252d
+- https://images.unsplash.com/photo-1654700194977-a1f7cc4d7884
+- https://images.unsplash.com/photo-1660860547079-fd4845880af9
+- https://images.unsplash.com/photo-1668365179846-3333fe14f552
+- https://images.unsplash.com/photo-1670541481909-0b2c047fb45a
+- https://images.unsplash.com/photo-1671642883395-0ab89c3ac890
+- https://images.unsplash.com/photo-1671644730555-916aa8d8157f
+- https://images.unsplash.com/photo-1674329042475-de1a95b4ca62
+- https://images.unsplash.com/photo-1676696706907-0e04665b80bd
+- https://images.unsplash.com/photo-1677045419454-e8b201856472
+- https://images.unsplash.com/photo-1677466894051-010aa2b2c07b
+- https://images.unsplash.com/photo-1679006831648-7c9ea12e5807
+- https://images.unsplash.com/photo-1679156271376-3a69ba96a2dc
+- https://images.unsplash.com/photo-1679156271456-d6068c543ee7
+- https://images.unsplash.com/photo-1679156272446-30738eb5c4e7
+- https://images.unsplash.com/photo-1680200256120-8ac04eb6f01d
+- https://images.unsplash.com/photo-1682629846138-7db022565bd5
+- https://images.unsplash.com/photo-1684868268327-7e5590bcfbd6
+- https://images.unsplash.com/photo-1685970731194-e27b477e87ba
+- https://images.unsplash.com/photo-1686865604150-43f95d61416c
+- https://images.unsplash.com/photo-1687253946687-a3713aa25b2f
+- https://images.unsplash.com/photo-1688382654723-a7366006519b
+- https://images.unsplash.com/photo-1689397136362-dce64e557fcc
+- https://images.unsplash.com/photo-1690175867343-2af70ea57537
+- https://images.unsplash.com/photo-1692249444938-1d39b550a441
+- https://images.unsplash.com/photo-1693212793204-bcea856c75fe
+- https://images.unsplash.com/photo-1693213085235-ea6deadf8cee
+- https://images.unsplash.com/photo-1701777892740-88419a701472
+- https://images.unsplash.com/photo-1705326452390-3ecf6070595f
+- https://images.unsplash.com/photo-1705326454924-f6777522b030
+- https://images.unsplash.com/photo-1705326455036-0fab8ecba04d
+- https://images.unsplash.com/photo-1705575463786-474f9271b1e1
+- https://images.unsplash.com/photo-1705575490492-4e91fd97bbb4
+- https://images.unsplash.com/photo-1705674337411-3b89e5afcc11
+- https://images.unsplash.com/photo-1707149974686-0c198fdebd51
+- https://images.unsplash.com/photo-1708221269975-cc31682c7fc4
+- https://images.unsplash.com/photo-1708601421101-9ad139d83f4d
+- https://images.unsplash.com/photo-1713950920412-97799efdf870
+- https://images.unsplash.com/photo-1715374033196-0ff662284a7e
+- https://images.unsplash.com/photo-1720528347713-803c714e9d09
+- https://images.unsplash.com/photo-1721103418312-b0057a8c31c2
+- https://images.unsplash.com/photo-1721103418939-5112f0ccfac8
+- https://images.unsplash.com/photo-1721807644561-9efcabee5c42
+- https://images.unsplash.com/photo-1722410180687-b05b50922362
+- https://images.unsplash.com/photo-1725918319261-521ecee8ddfa
+- https://images.unsplash.com/photo-1725918319277-bde4167ffb22
+- https://images.unsplash.com/photo-1727990865600-91f8cb8b0168
+- https://images.unsplash.com/photo-1728381031272-ba3f537feadd
+- https://images.unsplash.com/photo-1733937108021-d5db469f2216
+- https://images.unsplash.com/photo-1735480165343-96034e9528f9
+- https://images.unsplash.com/photo-1737515024800-5275fe7ee929
+- https://images.unsplash.com/photo-1738754712726-d126c15e206b
+- https://images.unsplash.com/photo-1738754719555-05aca36707b1
+- https://images.unsplash.com/photo-1740567389909-b36e9cadbef9
+- https://images.unsplash.com/photo-1741071520895-47d81779c11e
+- https://images.unsplash.com/photo-1741071520904-37ef3c0fea09
+- https://images.unsplash.com/photo-1741207154948-66f7fa63c35a
+- https://images.unsplash.com/photo-1742627032795-1dfb552448ce
+- https://images.unsplash.com/photo-1743264385411-57c883bdc0ea
+- https://images.unsplash.com/photo-1744369382892-eb5b6a2fdc6f
+- https://images.unsplash.com/photo-1744822220368-c380740bfc7f
+- https://images.unsplash.com/photo-1746458258667-63bf641e4db3
+- https://images.unsplash.com/photo-1749125380446-60fd7c5ba4cb
+- https://images.unsplash.com/photo-1751606615009-30f61ff1a510
+- https://images.unsplash.com/photo-1756483560049-e7b2208f99a0
+- https://images.unsplash.com/photo-1758712508646-49eb3ced4e89
+- https://images.unsplash.com/photo-1758995115682-1452a1a9e35b
+- https://images.unsplash.com/photo-1758995115857-2de1eb6283d0
+- https://images.unsplash.com/photo-1758995116383-f51775896add
+- https://images.unsplash.com/photo-1760040804006-a391d615eaa3
+- https://images.unsplash.com/photo-1761222101900-9c9e34fac2ce
+- https://images.unsplash.com/photo-1762505464446-c0760d740aee
+- https://images.unsplash.com/photo-1762505464779-17f78cbfa8b4
+- https://images.unsplash.com/photo-1763029513623-37d488cb97b1
+- https://images.unsplash.com/photo-1763129636638-615f11f1ad80
+- https://images.unsplash.com/photo-1763575648373-f59cd73a4ece
+- https://images.unsplash.com/photo-1763575648452-282e12a329d9
+- https://images.unsplash.com/photo-1763575648485-adc77574d7bf
+- https://images.unsplash.com/photo-1764181106586-1ca290a3a395
+- https://images.unsplash.com/photo-1764512680324-048f158cab2b
+- https://images.unsplash.com/photo-1766174731065-551e4bdb0a23
+- https://images.unsplash.com/photo-1768359666502-306694fa6fcf
+- https://images.unsplash.com/photo-1768423685978-42fe24ec39a0
+- https://images.unsplash.com/photo-1769038936714-0c0ac933c379
+- https://images.unsplash.com/photo-1769151591224-2eee6793b885
+- https://images.unsplash.com/photo-1769805222409-b493ba61703b
+- https://images.unsplash.com/photo-1771515411694-57fb626159d1
+- https://images.unsplash.com/photo-1771734065116-61e16b353ded
+- https://images.unsplash.com/photo-1772442125263-c9dd28bbd938
+- https://images.unsplash.com/photo-1772442125267-7640b4b5f2fe
+- https://images.unsplash.com/photo-1772442125299-dc4d557ec273
+- https://images.unsplash.com/photo-1773929345739-94db8a4ccd0c
+- https://images.unsplash.com/photo-1775021723698-b9afeaa084d1
+- https://images.unsplash.com/photo-1775135946288-ab8f63edff52
+- https://images.unsplash.com/photo-1777126413365-f4113a23eeab
+- https://images.unsplash.com/photo-1777126413547-10124c595c84
+- https://images.unsplash.com/photo-1777126413571-8ec9bf884245
+- https://images.unsplash.com/photo-1777817117657-d2fa6aacef06
+- https://images.unsplash.com/photo-1777999745582-781ebbd8c7b9
+- https://images.unsplash.com/photo-1777999802051-f6f0296e76af
+- https://images.unsplash.com/photo-1778000000743-87e855360c51
+- https://images.unsplash.com/photo-1778182553300-7593326ca29d
+- https://images.unsplash.com/photo-1779398189676-59b2e1102ca6
+- https://images.unsplash.com/photo-1780250784120-c83d1bbbebe8
+- https://images.unsplash.com/photo-1780745167657-9144974347c4
+- https://images.unsplash.com/photo-1781617783279-8288db057bd6
+- https://images.unsplash.com/photo-1781617783301-554c857fc7ea
+- https://images.unsplash.com/photo-1781617783311-243520abc3fc
+- https://images.unsplash.com/photo-1782224743942-fbe4cdf2ce6b
+- https://images.unsplash.com/photo-1782786660826-5e7f1651b68c
+- https://images.unsplash.com/photo-1783541507490-edb026e2a961
+- https://images.unsplash.com/photo-1784822041171-13e87aebc1bf
+- https://images.unsplash.com/photo-1785809998813-ee7a68ec1346
+- https://images.unsplash.com/photo-1786052337650-9e1c0dd01f5e
+- https://images.unsplash.com/photo-1786052347285-3ad7f12c738f
+- https://images.unsplash.com/photo-1786228578869-71ecde3dc43e
+- https://images.unsplash.com/photo-1787520309842-6a8e4b7cdd7f
+- https://images.unsplash.com/photo-1787769499046-8a94b2de1f62
+- https://images.unsplash.com/photo-1787769500047-913e2464bb03
+- https://images.unsplash.com/photo-1787831398033-d70495c1e8a4
+- https://images.unsplash.com/photo-1794567175644-13dc32d8aaba
+- https://images.unsplash.com/photo-1794621004088-48910aebeb7a
+
+Image path -> source photo:
+
+- /images/about/about-artisan-hands.webp <- photo-1628058494685-6c2f796ac24a
+- /images/about/about-jewellery-still-life.webp <- photo-1660860547079-fd4845880af9
+- /images/about/about-ring-macro.webp <- photo-1499899833954-5ecd9439d17f
+- /images/about/about-showroom-display.webp <- photo-1764512680324-048f158cab2b
+- /images/about/faq-ring-box.webp <- photo-1631982690223-8aa4be0a2497
+- /images/about/journey-atelier.webp <- photo-1715374033196-0ff662284a7e
+- /images/about/journey-collections.webp <- photo-1721807644561-9efcabee5c42
+- /images/about/journey-heirloom.webp <- photo-1721103418939-5112f0ccfac8
+- /images/about/journey-sketch.webp <- photo-1763575648373-f59cd73a4ece
+- /images/about/journey-your-story.webp <- photo-1607703829739-c05b7beddf60
+- /images/about/mission-necklace-bust.webp <- photo-1688382654723-a7366006519b
+- /images/about/philosophy-silk.webp <- photo-1676696706907-0e04665b80bd
+- /images/about/story-heirloom.webp <- photo-1775135946288-ab8f63edff52
+- /images/about/story-quote-velvet.webp <- photo-1705674337411-3b89e5afcc11
+- /images/about/story-sketchbook.webp <- photo-1763575648452-282e12a329d9
+- /images/about/why-gift-box.webp <- photo-1779398189676-59b2e1102ca6
+- /images/bangles/bangle-craft.webp <- photo-1781617783311-243520abc3fc
+- /images/bangles/bangles-bridal.webp <- photo-1679156271456-d6068c543ee7
+- /images/bangles/bangles-contemporary.webp <- photo-1690175867343-2af70ea57537
+- /images/bangles/bangles-diamond.webp <- photo-1692249444938-1d39b550a441
+- /images/bangles/bangles-gold.webp <- photo-1728381031272-ba3f537feadd
+- /images/bangles/infinity-diamond-bangle-1.webp <- photo-1740567389909-b36e9cadbef9
+- /images/bangles/infinity-diamond-bangle-2.webp <- photo-1741071520895-47d81779c11e
+- /images/bangles/infinity-diamond-bangle-3.webp <- photo-1741071520904-37ef3c0fea09
+- /images/bangles/infinity-diamond-bangle-4.webp <- photo-1611598935678-c88dca238fce
+- /images/bangles/infinity-diamond-bangle.webp <- photo-1679156272446-30738eb5c4e7
+- /images/bangles/meridian-open-bangle-1.webp <- photo-1758995116383-f51775896add
+- /images/bangles/meridian-open-bangle-2.webp <- photo-1768359666502-306694fa6fcf
+- /images/bangles/meridian-open-bangle-3.webp <- photo-1787769499046-8a94b2de1f62
+- /images/bangles/meridian-open-bangle-4.webp <- photo-1787769500047-913e2464bb03
+- /images/bangles/meridian-open-bangle.webp <- photo-1690175867343-2af70ea57537
+- /images/bangles/nakshi-carved-bangles-1.webp <- photo-1692249444938-1d39b550a441
+- /images/bangles/nakshi-carved-bangles-2.webp <- photo-1728381031272-ba3f537feadd
+- /images/bangles/nakshi-carved-bangles-3.webp <- photo-1740567389909-b36e9cadbef9
+- /images/bangles/nakshi-carved-bangles-4.webp <- photo-1741071520895-47d81779c11e
+- /images/bangles/nakshi-carved-bangles.webp <- photo-1741071520904-37ef3c0fea09
+- /images/bangles/rajwada-polki-bangles-1.webp <- photo-1679156271456-d6068c543ee7
+- /images/bangles/rajwada-polki-bangles-2.webp <- photo-1611598935678-c88dca238fce
+- /images/bangles/rajwada-polki-bangles-3.webp <- photo-1679156272446-30738eb5c4e7
+- /images/bangles/rajwada-polki-bangles-4.webp <- photo-1758995116383-f51775896add
+- /images/bangles/rajwada-polki-bangles.webp <- photo-1768359666502-306694fa6fcf
+- /images/bangles/shringar-bridal-kadas-1.webp <- photo-1787769499046-8a94b2de1f62
+- /images/bangles/shringar-bridal-kadas-2.webp <- photo-1787769500047-913e2464bb03
+- /images/bangles/shringar-bridal-kadas-3.webp <- photo-1690175867343-2af70ea57537
+- /images/bangles/shringar-bridal-kadas-4.webp <- photo-1692249444938-1d39b550a441
+- /images/bangles/shringar-bridal-kadas.webp <- photo-1728381031272-ba3f537feadd
+- /images/banners/banner-about.webp <- photo-1785809998813-ee7a68ec1346
+- /images/banners/banner-bangles.webp <- photo-1611598935678-c88dca238fce
+- /images/banners/banner-bracelets.webp <- photo-1573408301185-9146fe634ad0
+- /images/banners/banner-bridal.webp <- photo-1653227907864-560dce4c252d
+- /images/banners/banner-care.webp <- photo-1780745167657-9144974347c4
+- /images/banners/banner-collections.webp <- photo-1660860547079-fd4845880af9
+- /images/banners/banner-contact.webp <- photo-1764512680324-048f158cab2b
+- /images/banners/banner-contemporary.webp <- photo-1679156272446-30738eb5c4e7
+- /images/banners/banner-craftsmanship.webp <- photo-1794567175644-13dc32d8aaba
+- /images/banners/banner-diamond.webp <- photo-1705575490492-4e91fd97bbb4
+- /images/banners/banner-earrings.webp <- photo-1585960622850-ed33c41d6418
+- /images/banners/banner-engagement.webp <- photo-1680200256120-8ac04eb6f01d
+- /images/banners/banner-faq.webp <- photo-1619043518800-7f14be467dca
+- /images/banners/banner-featured-signature.webp <- photo-1600862754152-80a263dd564f
+- /images/banners/banner-gallery.webp <- photo-1721807644561-9efcabee5c42
+- /images/banners/banner-gold.webp <- photo-1749125380446-60fd7c5ba4cb
+- /images/banners/banner-jewellery-details.webp <- photo-1676696706907-0e04665b80bd
+- /images/banners/banner-necklaces.webp <- photo-1601121141461-9d6647bca1ed
+- /images/banners/banner-our-story.webp <- photo-1610173826014-d131b02d69ca
+- /images/banners/banner-pendants.webp <- photo-1585506172580-9564a524231f
+- /images/banners/banner-platinum.webp <- photo-1622398925373-3f91b1e275f5
+- /images/banners/banner-rings.webp <- photo-1713950920412-97799efdf870
+- /images/banners/banner-signature.webp <- photo-1620656798579-1984d9e87df7
+- /images/banners/banner-silver.webp <- photo-1762505464446-c0760d740aee
+- /images/banners/banner-story-signature.webp <- photo-1758995115857-2de1eb6283d0
+- /images/banners/banner-traditional.webp <- photo-1686865604150-43f95d61416c
+- /images/banners/cta-about.webp <- photo-1561828995-aa79a2db86dd
+- /images/banners/cta-bangles.webp <- photo-1758995116383-f51775896add
+- /images/banners/cta-contemporary.webp <- photo-1512163143273-bde0e3cc7407
+- /images/banners/cta-craftsmanship.webp <- photo-1763575648485-adc77574d7bf
+- /images/banners/cta-diamond.webp <- photo-1551947391-249dcb8ed976
+- /images/banners/cta-engagement.webp <- photo-1605100804763-247f67b3557e
+- /images/banners/cta-gold.webp <- photo-1746458258667-63bf641e4db3
+- /images/banners/cta-necklaces.webp <- photo-1758995115682-1452a1a9e35b
+- /images/banners/cta-pendants.webp <- photo-1605102809003-f6164c9b1665
+- /images/banners/cta-platinum.webp <- photo-1721103418939-5112f0ccfac8
+- /images/banners/cta-rings.webp <- photo-1543294001-f7cd5d7fb516
+- /images/bracelets/bracelets-chain.webp <- photo-1633810543462-77c4a3b13f07
+- /images/bracelets/bracelets-diamond.webp <- photo-1602173574767-37ac01994b2a
+- /images/bracelets/bracelets-gold.webp <- photo-1763029513623-37d488cb97b1
+- /images/bracelets/bracelets-tennis.webp <- photo-1639065643006-e217c4fee12e
+- /images/bracelets/cascade-tennis-bracelet-1.webp <- photo-1605884878538-6468614df578
+- /images/bracelets/cascade-tennis-bracelet-2.webp <- photo-1761222101900-9c9e34fac2ce
+- /images/bracelets/cascade-tennis-bracelet-3.webp <- photo-1689397136362-dce64e557fcc
+- /images/bracelets/cascade-tennis-bracelet-4.webp <- photo-1573408301185-9146fe634ad0
+- /images/bracelets/cascade-tennis-bracelet.webp <- photo-1597006354623-4cf80ed86522
+- /images/bracelets/florette-diamond-bracelet-1.webp <- photo-1668365179846-3333fe14f552
+- /images/bracelets/florette-diamond-bracelet-2.webp <- photo-1777817117657-d2fa6aacef06
+- /images/bracelets/florette-diamond-bracelet-3.webp <- photo-1777999802051-f6f0296e76af
+- /images/bracelets/florette-diamond-bracelet-4.webp <- photo-1778000000743-87e855360c51
+- /images/bracelets/florette-diamond-bracelet.webp <- photo-1786052347285-3ad7f12c738f
+- /images/bracelets/heritage-link-bracelet-1.webp <- photo-1619119069152-a2b331eb392a
+- /images/bracelets/heritage-link-bracelet-2.webp <- photo-1639065643006-e217c4fee12e
+- /images/bracelets/heritage-link-bracelet-3.webp <- photo-1689397136362-dce64e557fcc
+- /images/bracelets/heritage-link-bracelet-4.webp <- photo-1633810543462-77c4a3b13f07
+- /images/bracelets/heritage-link-bracelet.webp <- photo-1602173574767-37ac01994b2a
+- /images/bracelets/orbit-platinum-bracelet-1.webp <- photo-1763029513623-37d488cb97b1
+- /images/bracelets/orbit-platinum-bracelet-2.webp <- photo-1605884878538-6468614df578
+- /images/bracelets/orbit-platinum-bracelet-3.webp <- photo-1761222101900-9c9e34fac2ce
+- /images/bracelets/orbit-platinum-bracelet-4.webp <- photo-1573408301185-9146fe634ad0
+- /images/bracelets/orbit-platinum-bracelet.webp <- photo-1597006354623-4cf80ed86522
+- /images/bracelets/sculpt-silver-cuff-1.webp <- photo-1668365179846-3333fe14f552
+- /images/bracelets/sculpt-silver-cuff-2.webp <- photo-1777817117657-d2fa6aacef06
+- /images/bracelets/sculpt-silver-cuff-3.webp <- photo-1777999802051-f6f0296e76af
+- /images/bracelets/sculpt-silver-cuff-4.webp <- photo-1778000000743-87e855360c51
+- /images/bracelets/sculpt-silver-cuff.webp <- photo-1786052347285-3ad7f12c738f
+- /images/bracelets/styling-solo.webp <- photo-1619119069152-a2b331eb392a
+- /images/bracelets/styling-stack.webp <- photo-1679156271456-d6068c543ee7
+- /images/bracelets/styling-watch.webp <- photo-1633810543462-77c4a3b13f07
+- /images/bridal/bridal-appointment.webp <- photo-1650389236412-e7413cbcf2fe
+- /images/bridal/bridal-banner-home.webp <- photo-1653227907864-560dce4c252d
+- /images/bridal/bridal-contemporary.webp <- photo-1569397288884-4d43d6738fbd
+- /images/bridal/bridal-intro-hands.webp <- photo-1768359666502-306694fa6fcf
+- /images/bridal/bridal-intro-main.webp <- photo-1725918319277-bde4167ffb22
+- /images/bridal/bridal-set-feature.webp <- photo-1769805222409-b493ba61703b
+- /images/bridal/bridal-traditional.webp <- photo-1743264385411-57c883bdc0ea
+- /images/bridal/styling-haldi.webp <- photo-1751606615009-30f61ff1a510
+- /images/bridal/styling-mehendi.webp <- photo-1738754712726-d126c15e206b
+- /images/bridal/styling-reception.webp <- photo-1738754719555-05aca36707b1
+- /images/bridal/styling-wedding.webp <- photo-1570212773364-e30cd076539e
+- /images/care/care-diamond.webp <- photo-1588814096146-e7c56156f9f8
+- /images/care/care-faq.webp <- photo-1777126413547-10124c595c84
+- /images/care/care-gold.webp <- photo-1685970731194-e27b477e87ba
+- /images/care/care-platinum.webp <- photo-1631982686092-e6561a853187
+- /images/care/care-silver.webp <- photo-1705326454924-f6777522b030
+- /images/care/care-storage.webp <- photo-1677466894051-010aa2b2c07b
+- /images/collections/bento-diamond.webp <- photo-1722410180687-b05b50922362
+- /images/collections/bento-gold.webp <- photo-1742627032795-1dfb552448ce
+- /images/collections/bento-platinum.webp <- photo-1784822041171-13e87aebc1bf
+- /images/collections/bento-signature.webp <- photo-1721103418312-b0057a8c31c2
+- /images/collections/bento-silver.webp <- photo-1744369382892-eb5b6a2fdc6f
+- /images/collections/category-bangles.webp <- photo-1740567389909-b36e9cadbef9
+- /images/collections/category-bracelets.webp <- photo-1602173574767-37ac01994b2a
+- /images/collections/category-earrings.webp <- photo-1693213085235-ea6deadf8cee
+- /images/collections/category-necklaces.webp <- photo-1744822220368-c380740bfc7f
+- /images/collections/category-pendants.webp <- photo-1623321673989-830eff0fd59f
+- /images/collections/category-ring-contemporary.webp <- photo-1762505464779-17f78cbfa8b4
+- /images/collections/category-ring-diamond.webp <- photo-1679156271376-3a69ba96a2dc
+- /images/collections/category-ring-engagement.webp <- photo-1760040804006-a391d615eaa3
+- /images/collections/category-ring-gold.webp <- photo-1559006864-38a01f201f95
+- /images/collections/category-rings.webp <- photo-1780250784120-c83d1bbbebe8
+- /images/collections/category-silver-earrings.webp <- photo-1671642883395-0ab89c3ac890
+- /images/collections/category-silver-necklaces.webp <- photo-1771515411694-57fb626159d1
+- /images/collections/category-silver-rings.webp <- photo-1607703829739-c05b7beddf60
+- /images/collections/collection-bridal.webp <- photo-1587271598589-3f91d0872f66
+- /images/collections/collection-contemporary.webp <- photo-1787769499046-8a94b2de1f62
+- /images/collections/collection-diamond.webp <- photo-1786228578869-71ecde3dc43e
+- /images/collections/collection-engagement.webp <- photo-1769038936714-0c0ac933c379
+- /images/collections/collection-gold.webp <- photo-1771734065116-61e16b353ded
+- /images/collections/collection-platinum.webp <- photo-1605884878538-6468614df578
+- /images/collections/collection-silver.webp <- photo-1535632066927-ab7c9ab60908
+- /images/collections/collection-traditional.webp <- photo-1590166223826-12dee1677420
+- /images/collections/mega-bangles.webp <- photo-1741071520895-47d81779c11e
+- /images/collections/mega-bracelets.webp <- photo-1597006354623-4cf80ed86522
+- /images/collections/mega-earrings.webp <- photo-1617038220319-276d3cfab638
+- /images/collections/mega-featured-bridal.webp <- photo-1594140700783-f9e70c7abc25
+- /images/collections/mega-featured-jewellery.webp <- photo-1650455221359-3aebf920bcc5
+- /images/collections/mega-necklaces.webp <- photo-1773929345739-94db8a4ccd0c
+- /images/collections/mega-pendants.webp <- photo-1506630448388-4e683c67ddb0
+- /images/collections/mega-rings.webp <- photo-1598560917807-1bae44bd2be8
+- /images/contact/showroom-interior.webp <- photo-1775021723698-b9afeaa084d1
+- /images/contact/showroom-lounge.webp <- photo-1764512680324-048f158cab2b
+- /images/contemporary/contemporary-everyday.webp <- photo-1621939745912-aad97fd3a34d
+- /images/contemporary/contemporary-geometric.webp <- photo-1741071520904-37ef3c0fea09
+- /images/contemporary/contemporary-minimal.webp <- photo-1783541507490-edb026e2a961
+- /images/contemporary/contemporary-statement.webp <- photo-1763029513623-37d488cb97b1
+- /images/contemporary/lookbook-dinner.webp <- photo-1600685890506-593fdf55949b
+- /images/contemporary/lookbook-gallery.webp <- photo-1639065643006-e217c4fee12e
+- /images/contemporary/lookbook-monday.webp <- photo-1613966561243-c6959a886009
+- /images/contemporary/lookbook-studio.webp <- photo-1786052337650-9e1c0dd01f5e
+- /images/contemporary/lookbook-weekend.webp <- photo-1693212793204-bcea856c75fe
+- /images/craftsmanship/craft-detailing.webp <- photo-1794621004088-48910aebeb7a
+- /images/craftsmanship/craft-gemstone-selection.webp <- photo-1621329109234-d7657d2f3846
+- /images/craftsmanship/craft-handcrafting.webp <- photo-1628058494685-6c2f796ac24a
+- /images/craftsmanship/craft-sketching.webp <- photo-1763575648373-f59cd73a4ece
+- /images/craftsmanship/gold-casting.webp <- photo-1781617783311-243520abc3fc
+- /images/craftsmanship/gold-finishing.webp <- photo-1787769500047-913e2464bb03
+- /images/craftsmanship/gold-granulation.webp <- photo-1701777892740-88419a701472
+- /images/craftsmanship/philosophy-bench.webp <- photo-1705674337411-3b89e5afcc11
+- /images/craftsmanship/process-finishing.webp <- photo-1638208170417-2464f9699df1
+- /images/craftsmanship/process-material.webp <- photo-1705575463786-474f9271b1e1
+- /images/craftsmanship/process-polishing.webp <- photo-1785809998813-ee7a68ec1346
+- /images/craftsmanship/process-setting.webp <- photo-1715374033196-0ff662284a7e
+- /images/craftsmanship/process-shaping.webp <- photo-1794567175644-13dc32d8aaba
+- /images/craftsmanship/process-sketching.webp <- photo-1763575648452-282e12a329d9
+- /images/diamond/diamond-4cs.webp <- photo-1560427450-00fa9481f01e
+- /images/diamond/diamond-intro-loupe.webp <- photo-1551947391-249dcb8ed976
+- /images/diamond/diamond-intro-main.webp <- photo-1762505464446-c0760d740aee
+- /images/diamond/diamond-signature-feature.webp <- photo-1605884878538-6468614df578
+- /images/earrings/arc-gold-hoops-1.webp <- photo-1769151591224-2eee6793b885
+- /images/earrings/arc-gold-hoops-2.webp <- photo-1787520309842-6a8e4b7cdd7f
+- /images/earrings/arc-gold-hoops-3.webp <- photo-1687253946687-a3713aa25b2f
+- /images/earrings/arc-gold-hoops-4.webp <- photo-1639755110737-a1f209704fed
+- /images/earrings/arc-gold-hoops.webp <- photo-1652766540048-de0a878a3266
+- /images/earrings/celeste-emerald-chandeliers-1.webp <- photo-1671644730555-916aa8d8157f
+- /images/earrings/celeste-emerald-chandeliers-2.webp <- photo-1727990865600-91f8cb8b0168
+- /images/earrings/celeste-emerald-chandeliers-3.webp <- photo-1777999745582-781ebbd8c7b9
+- /images/earrings/celeste-emerald-chandeliers-4.webp <- photo-1778182553300-7593326ca29d
+- /images/earrings/celeste-emerald-chandeliers.webp <- photo-1782224743942-fbe4cdf2ce6b
+- /images/earrings/devika-temple-jhumkas-1.webp <- photo-1735480165343-96034e9528f9
+- /images/earrings/devika-temple-jhumkas-2.webp <- photo-1764181106586-1ca290a3a395
+- /images/earrings/devika-temple-jhumkas-3.webp <- photo-1777126413365-f4113a23eeab
+- /images/earrings/devika-temple-jhumkas-4.webp <- photo-1674329042475-de1a95b4ca62
+- /images/earrings/devika-temple-jhumkas.webp <- photo-1693212793204-bcea856c75fe
+- /images/earrings/earrings-drops.webp <- photo-1693213085235-ea6deadf8cee
+- /images/earrings/earrings-hoops.webp <- photo-1671642883395-0ab89c3ac890
+- /images/earrings/earrings-jhumkas.webp <- photo-1535632066927-ab7c9ab60908
+- /images/earrings/earrings-statement.webp <- photo-1590166223826-12dee1677420
+- /images/earrings/earrings-studs.webp <- photo-1617038220319-276d3cfab638
+- /images/earrings/mehr-ruby-drop-earrings-1.webp <- photo-1621939745912-aad97fd3a34d
+- /images/earrings/mehr-ruby-drop-earrings-2.webp <- photo-1701777892740-88419a701472
+- /images/earrings/mehr-ruby-drop-earrings-3.webp <- photo-1653227907864-560dce4c252d
+- /images/earrings/mehr-ruby-drop-earrings-4.webp <- photo-1769151591224-2eee6793b885
+- /images/earrings/mehr-ruby-drop-earrings.webp <- photo-1787520309842-6a8e4b7cdd7f
+- /images/earrings/noor-kundan-chandbalis-1.webp <- photo-1687253946687-a3713aa25b2f
+- /images/earrings/noor-kundan-chandbalis-2.webp <- photo-1639755110737-a1f209704fed
+- /images/earrings/noor-kundan-chandbalis-3.webp <- photo-1652766540048-de0a878a3266
+- /images/earrings/noor-kundan-chandbalis-4.webp <- photo-1671644730555-916aa8d8157f
+- /images/earrings/noor-kundan-chandbalis.webp <- photo-1727990865600-91f8cb8b0168
+- /images/earrings/perle-silver-drops-1.webp <- photo-1777999745582-781ebbd8c7b9
+- /images/earrings/perle-silver-drops-2.webp <- photo-1778182553300-7593326ca29d
+- /images/earrings/perle-silver-drops-3.webp <- photo-1782224743942-fbe4cdf2ce6b
+- /images/earrings/perle-silver-drops-4.webp <- photo-1735480165343-96034e9528f9
+- /images/earrings/perle-silver-drops.webp <- photo-1764181106586-1ca290a3a395
+- /images/earrings/solene-diamond-studs-1.webp <- photo-1777126413365-f4113a23eeab
+- /images/earrings/solene-diamond-studs-2.webp <- photo-1674329042475-de1a95b4ca62
+- /images/earrings/solene-diamond-studs-3.webp <- photo-1693212793204-bcea856c75fe
+- /images/earrings/solene-diamond-studs-4.webp <- photo-1693213085235-ea6deadf8cee
+- /images/earrings/solene-diamond-studs.webp <- photo-1671642883395-0ab89c3ac890
+- /images/engagement/engagement-couple.webp <- photo-1782786660826-5e7f1651b68c
+- /images/engagement/engagement-diamond.webp <- photo-1766174731065-551e4bdb0a23
+- /images/engagement/engagement-solitaire.webp <- photo-1779398189676-59b2e1102ca6
+- /images/engagement/proposal-dinner.webp <- photo-1654700194977-a1f7cc4d7884
+- /images/engagement/proposal-flowers.webp <- photo-1741207154948-66f7fa63c35a
+- /images/engagement/proposal-sunset.webp <- photo-1708221269975-cc31682c7fc4
+- /images/engagement/proposal-together.webp <- photo-1758712508646-49eb3ced4e89
+- /images/gallery/artisan-1.webp <- photo-1772442125263-c9dd28bbd938
+- /images/gallery/artisan-2.webp <- photo-1794621004088-48910aebeb7a
+- /images/gallery/artisan-3.webp <- photo-1521133573892-e44906baee46
+- /images/gallery/artisan-4.webp <- photo-1777126413571-8ec9bf884245
+- /images/gallery/artisan-5.webp <- photo-1772442125267-7640b4b5f2fe
+- /images/gallery/artisan-6.webp <- photo-1781617783279-8288db057bd6
+- /images/gallery/bridal-gallery-nath.webp <- photo-1687253946687-a3713aa25b2f
+- /images/gallery/bridal-gallery-tikka.webp <- photo-1598560917505-59a3ad559071
+- /images/gallery/craft-gallery-1.webp <- photo-1772442125299-dc4d557ec273
+- /images/gallery/craft-gallery-2.webp <- photo-1777126413547-10124c595c84
+- /images/gallery/craft-gallery-3.webp <- photo-1560427450-00fa9481f01e
+- /images/gallery/craft-gallery-4.webp <- photo-1725918319261-521ecee8ddfa
+- /images/gallery/craft-gallery-5.webp <- photo-1705575463786-474f9271b1e1
+- /images/gallery/craft-gallery-6.webp <- photo-1781617783301-554c857fc7ea
+- /images/gallery/gallery-bridal-box.webp <- photo-1775135946288-ab8f63edff52
+- /images/gallery/gallery-bridal-choker.webp <- photo-1617633150878-7df1d12a9a57
+- /images/gallery/gallery-bridal-hands.webp <- photo-1679156271456-d6068c543ee7
+- /images/gallery/gallery-bridal-portrait.webp <- photo-1679006831648-7c9ea12e5807
+- /images/gallery/gallery-bridal-set.webp <- photo-1708601421101-9ad139d83f4d
+- /images/gallery/gallery-diamond-earrings.webp <- photo-1769151591224-2eee6793b885
+- /images/gallery/gallery-diamond-pendant.webp <- photo-1589128777073-263566ae5e4d
+- /images/gallery/gallery-diamond-riviere.webp <- photo-1743264385411-57c883bdc0ea
+- /images/gallery/gallery-diamond-solitaire.webp <- photo-1589674781759-c21c37956a44
+- /images/gallery/gallery-diamond-tennis.webp <- photo-1761222101900-9c9e34fac2ce
+- /images/gallery/gallery-gold-bangles.webp <- photo-1611598935678-c88dca238fce
+- /images/gallery/gallery-gold-chain.webp <- photo-1619119069152-a2b331eb392a
+- /images/gallery/gallery-gold-haar.webp <- photo-1569397288884-4d43d6738fbd
+- /images/gallery/gallery-gold-hoops.webp <- photo-1787520309842-6a8e4b7cdd7f
+- /images/gallery/gallery-gold-pendant.webp <- photo-1599643477877-530eb83abc8e
+- /images/gallery/gallery-gold-ring.webp <- photo-1603561591411-07134e71a2a9
+- /images/gallery/gallery-traditional-chandbali.webp <- photo-1733937108021-d5db469f2216
+- /images/gallery/gallery-traditional-jhumkas.webp <- photo-1756483560049-e7b2208f99a0
+- /images/gallery/gallery-traditional-polki.webp <- photo-1721103418312-b0057a8c31c2
+- /images/gallery/gallery-traditional-temple.webp <- photo-1738754719555-05aca36707b1
+- /images/gallery/signature-gallery-1.webp <- photo-1685970731194-e27b477e87ba
+- /images/gallery/signature-gallery-2.webp <- photo-1603561596973-8166e9e089d1
+- /images/gallery/signature-gallery-3.webp <- photo-1535632066927-ab7c9ab60908
+- /images/gallery/signature-gallery-4.webp <- photo-1573408301185-9146fe634ad0
+- /images/gallery/signature-gallery-5.webp <- photo-1636103952204-0b738c225264
+- /images/gallery/signature-gallery-6.webp <- photo-1690175867343-2af70ea57537
+- /images/gold/gold-bangles.webp <- photo-1692249444938-1d39b550a441
+- /images/gold/gold-earrings.webp <- photo-1590166223826-12dee1677420
+- /images/gold/gold-intro-detail.webp <- photo-1701777892740-88419a701472
+- /images/gold/gold-intro-main.webp <- photo-1679156272446-30738eb5c4e7
+- /images/gold/gold-necklaces.webp <- photo-1705326454924-f6777522b030
+- /images/gold/gold-rings.webp <- photo-1768423685978-42fe24ec39a0
+- /images/hero/hero-bridal-gold.webp <- photo-1686865604150-43f95d61416c
+- /images/hero/hero-diamond-brilliance.webp <- photo-1601121141461-9d6647bca1ed
+- /images/hero/hero-heritage-polki.webp <- photo-1633555234296-657a18d8b81a
+- /images/hero/hero-signature-emerald.webp <- photo-1585960622850-ed33c41d6418
+- /images/necklaces/aura-layered-silver-necklace-1.webp <- photo-1758995115682-1452a1a9e35b
+- /images/necklaces/aura-layered-silver-necklace-2.webp <- photo-1758995115857-2de1eb6283d0
+- /images/necklaces/aura-layered-silver-necklace-3.webp <- photo-1722410180687-b05b50922362
+- /images/necklaces/aura-layered-silver-necklace-4.webp <- photo-1742627032795-1dfb552448ce
+- /images/necklaces/aura-layered-silver-necklace.webp <- photo-1744369382892-eb5b6a2fdc6f
+- /images/necklaces/emeraude-statement-necklace-1.webp <- photo-1744822220368-c380740bfc7f
+- /images/necklaces/emeraude-statement-necklace-2.webp <- photo-1771515411694-57fb626159d1
+- /images/necklaces/emeraude-statement-necklace-3.webp <- photo-1771734065116-61e16b353ded
+- /images/necklaces/emeraude-statement-necklace-4.webp <- photo-1773929345739-94db8a4ccd0c
+- /images/necklaces/emeraude-statement-necklace.webp <- photo-1783541507490-edb026e2a961
+- /images/necklaces/lakshmi-temple-haar-1.webp <- photo-1786052337650-9e1c0dd01f5e
+- /images/necklaces/lakshmi-temple-haar-2.webp <- photo-1749125380446-60fd7c5ba4cb
+- /images/necklaces/lakshmi-temple-haar-3.webp <- photo-1600862754152-80a263dd564f
+- /images/necklaces/lakshmi-temple-haar-4.webp <- photo-1721103418312-b0057a8c31c2
+- /images/necklaces/lakshmi-temple-haar.webp <- photo-1738754719555-05aca36707b1
+- /images/necklaces/linea-platinum-necklace-1.webp <- photo-1743264385411-57c883bdc0ea
+- /images/necklaces/linea-platinum-necklace-2.webp <- photo-1569397288884-4d43d6738fbd
+- /images/necklaces/linea-platinum-necklace-3.webp <- photo-1762505464446-c0760d740aee
+- /images/necklaces/linea-platinum-necklace-4.webp <- photo-1601121141461-9d6647bca1ed
+- /images/necklaces/linea-platinum-necklace.webp <- photo-1685970731194-e27b477e87ba
+- /images/necklaces/maharani-gold-necklace-1.webp <- photo-1705326454924-f6777522b030
+- /images/necklaces/maharani-gold-necklace-2.webp <- photo-1721103418939-5112f0ccfac8
+- /images/necklaces/maharani-gold-necklace-3.webp <- photo-1758995115682-1452a1a9e35b
+- /images/necklaces/maharani-gold-necklace-4.webp <- photo-1758995115857-2de1eb6283d0
+- /images/necklaces/maharani-gold-necklace.webp <- photo-1722410180687-b05b50922362
+- /images/necklaces/necklaces-choker.webp <- photo-1742627032795-1dfb552448ce
+- /images/necklaces/necklaces-diamond.webp <- photo-1744369382892-eb5b6a2fdc6f
+- /images/necklaces/necklaces-gold.webp <- photo-1744822220368-c380740bfc7f
+- /images/necklaces/necklaces-statement.webp <- photo-1771515411694-57fb626159d1
+- /images/necklaces/necklaces-traditional.webp <- photo-1787831398033-d70495c1e8a4
+- /images/necklaces/riviere-diamond-necklace-1.webp <- photo-1771734065116-61e16b353ded
+- /images/necklaces/riviere-diamond-necklace-2.webp <- photo-1773929345739-94db8a4ccd0c
+- /images/necklaces/riviere-diamond-necklace-3.webp <- photo-1783541507490-edb026e2a961
+- /images/necklaces/riviere-diamond-necklace-4.webp <- photo-1786052337650-9e1c0dd01f5e
+- /images/necklaces/riviere-diamond-necklace.webp <- photo-1749125380446-60fd7c5ba4cb
+- /images/necklaces/styling-choker.webp <- photo-1617627143750-d86bc21e42bb
+- /images/necklaces/styling-haar.webp <- photo-1624708530650-15863e927ed4
+- /images/necklaces/styling-layered.webp <- photo-1684868268327-7e5590bcfbd6
+- /images/necklaces/styling-riviere.webp <- photo-1707149974686-0c198fdebd51
+- /images/necklaces/zoya-polki-choker-1.webp <- photo-1600862754152-80a263dd564f
+- /images/necklaces/zoya-polki-choker-2.webp <- photo-1721103418312-b0057a8c31c2
+- /images/necklaces/zoya-polki-choker-3.webp <- photo-1738754719555-05aca36707b1
+- /images/necklaces/zoya-polki-choker-4.webp <- photo-1743264385411-57c883bdc0ea
+- /images/necklaces/zoya-polki-choker.webp <- photo-1569397288884-4d43d6738fbd
+- /images/pendants/amour-ruby-pendant-1.webp <- photo-1670541481909-0b2c047fb45a
+- /images/pendants/amour-ruby-pendant-2.webp <- photo-1682629846138-7db022565bd5
+- /images/pendants/amour-ruby-pendant-3.webp <- photo-1705326452390-3ecf6070595f
+- /images/pendants/amour-ruby-pendant-4.webp <- photo-1602752250055-5ebb552fc3ae
+- /images/pendants/amour-ruby-pendant.webp <- photo-1720528347713-803c714e9d09
+- /images/pendants/axis-platinum-pendant-1.webp <- photo-1589128777073-263566ae5e4d
+- /images/pendants/axis-platinum-pendant-2.webp <- photo-1636103952204-0b738c225264
+- /images/pendants/axis-platinum-pendant-3.webp <- photo-1598560917505-59a3ad559071
+- /images/pendants/axis-platinum-pendant-4.webp <- photo-1623321673989-830eff0fd59f
+- /images/pendants/axis-platinum-pendant.webp <- photo-1506630448388-4e683c67ddb0
+- /images/pendants/crescent-silver-pendant-1.webp <- photo-1599643477877-530eb83abc8e
+- /images/pendants/crescent-silver-pendant-2.webp <- photo-1585506172580-9564a524231f
+- /images/pendants/crescent-silver-pendant-3.webp <- photo-1773929345739-94db8a4ccd0c
+- /images/pendants/crescent-silver-pendant-4.webp <- photo-1783541507490-edb026e2a961
+- /images/pendants/crescent-silver-pendant.webp <- photo-1569397288884-4d43d6738fbd
+- /images/pendants/kamal-gold-pendant-1.webp <- photo-1670541481909-0b2c047fb45a
+- /images/pendants/kamal-gold-pendant-2.webp <- photo-1682629846138-7db022565bd5
+- /images/pendants/kamal-gold-pendant-3.webp <- photo-1705326452390-3ecf6070595f
+- /images/pendants/kamal-gold-pendant-4.webp <- photo-1602752250055-5ebb552fc3ae
+- /images/pendants/kamal-gold-pendant.webp <- photo-1720528347713-803c714e9d09
+- /images/pendants/larme-diamond-pendant-1.webp <- photo-1598560917505-59a3ad559071
+- /images/pendants/larme-diamond-pendant-2.webp <- photo-1623321673989-830eff0fd59f
+- /images/pendants/larme-diamond-pendant-3.webp <- photo-1506630448388-4e683c67ddb0
+- /images/pendants/larme-diamond-pendant-4.webp <- photo-1589128777073-263566ae5e4d
+- /images/pendants/larme-diamond-pendant.webp <- photo-1599643477877-530eb83abc8e
+- /images/pendants/pendants-diamond.webp <- photo-1585506172580-9564a524231f
+- /images/pendants/pendants-everyday.webp <- photo-1636103952204-0b738c225264
+- /images/pendants/pendants-gemstone.webp <- photo-1773929345739-94db8a4ccd0c
+- /images/pendants/pendants-gold.webp <- photo-1783541507490-edb026e2a961
+- /images/pendants/verde-emerald-pendant-1.webp <- photo-1569397288884-4d43d6738fbd
+- /images/pendants/verde-emerald-pendant-2.webp <- photo-1589128777073-263566ae5e4d
+- /images/pendants/verde-emerald-pendant-3.webp <- photo-1636103952204-0b738c225264
+- /images/pendants/verde-emerald-pendant-4.webp <- photo-1670541481909-0b2c047fb45a
+- /images/pendants/verde-emerald-pendant.webp <- photo-1682629846138-7db022565bd5
+- /images/platinum/platinum-intro-detail.webp <- photo-1602752250055-5ebb552fc3ae
+- /images/platinum/platinum-intro-main.webp <- photo-1639065643006-e217c4fee12e
+- /images/platinum/platinum-material.webp <- photo-1611955167811-4711904bb9f8
+- /images/rings/aurelia-twisted-band-1.webp <- photo-1613945407943-59cd755fd69e
+- /images/rings/aurelia-twisted-band-2.webp <- photo-1628926379972-9843ad139a8c
+- /images/rings/aurelia-twisted-band-3.webp <- photo-1677045419454-e8b201856472
+- /images/rings/aurelia-twisted-band-4.webp <- photo-1705326455036-0fab8ecba04d
+- /images/rings/aurelia-twisted-band.webp <- photo-1598560917807-1bae44bd2be8
+- /images/rings/eternal-vow-couple-bands-1.webp <- photo-1607703829739-c05b7beddf60
+- /images/rings/eternal-vow-couple-bands-2.webp <- photo-1603561591411-07134e71a2a9
+- /images/rings/eternal-vow-couple-bands-3.webp <- photo-1768423685978-42fe24ec39a0
+- /images/rings/eternal-vow-couple-bands-4.webp <- photo-1588814096146-e7c56156f9f8
+- /images/rings/eternal-vow-couple-bands.webp <- photo-1631982686092-e6561a853187
+- /images/rings/etoile-solitaire-ring-1.webp <- photo-1631982690223-8aa4be0a2497
+- /images/rings/etoile-solitaire-ring-2.webp <- photo-1784822041171-13e87aebc1bf
+- /images/rings/etoile-solitaire-ring-3.webp <- photo-1762505464779-17f78cbfa8b4
+- /images/rings/etoile-solitaire-ring-4.webp <- photo-1679156271376-3a69ba96a2dc
+- /images/rings/etoile-solitaire-ring.webp <- photo-1559006864-38a01f201f95
+- /images/rings/lumiere-halo-ring-1.webp <- photo-1780250784120-c83d1bbbebe8
+- /images/rings/lumiere-halo-ring-2.webp <- photo-1786228578869-71ecde3dc43e
+- /images/rings/lumiere-halo-ring-3.webp <- photo-1499899833954-5ecd9439d17f
+- /images/rings/lumiere-halo-ring-4.webp <- photo-1512163143273-bde0e3cc7407
+- /images/rings/lumiere-halo-ring.webp <- photo-1543294001-f7cd5d7fb516
+- /images/rings/luna-silver-stacking-rings-1.webp <- photo-1589674781759-c21c37956a44
+- /images/rings/luna-silver-stacking-rings-2.webp <- photo-1603561596973-8166e9e089d1
+- /images/rings/luna-silver-stacking-rings-3.webp <- photo-1605100804763-247f67b3557e
+- /images/rings/luna-silver-stacking-rings-4.webp <- photo-1611955167811-4711904bb9f8
+- /images/rings/luna-silver-stacking-rings.webp <- photo-1622398925373-3f91b1e275f5
+- /images/rings/rani-ruby-cocktail-ring-1.webp <- photo-1713950920412-97799efdf870
+- /images/rings/rani-ruby-cocktail-ring-2.webp <- photo-1613945407943-59cd755fd69e
+- /images/rings/rani-ruby-cocktail-ring-3.webp <- photo-1628926379972-9843ad139a8c
+- /images/rings/rani-ruby-cocktail-ring-4.webp <- photo-1677045419454-e8b201856472
+- /images/rings/rani-ruby-cocktail-ring.webp <- photo-1705326455036-0fab8ecba04d
+- /images/rings/rings-contemporary.webp <- photo-1588814096146-e7c56156f9f8
+- /images/rings/rings-diamond.webp <- photo-1631982686092-e6561a853187
+- /images/rings/rings-engagement.webp <- photo-1763129636638-615f11f1ad80
+- /images/rings/rings-gold.webp <- photo-1631982690223-8aa4be0a2497
+- /images/rings/verdana-emerald-ring-1.webp <- photo-1598560917807-1bae44bd2be8
+- /images/rings/verdana-emerald-ring-2.webp <- photo-1603561591411-07134e71a2a9
+- /images/rings/verdana-emerald-ring-3.webp <- photo-1768423685978-42fe24ec39a0
+- /images/rings/verdana-emerald-ring-4.webp <- photo-1784822041171-13e87aebc1bf
+- /images/rings/verdana-emerald-ring.webp <- photo-1762505464779-17f78cbfa8b4
+- /images/signature/signature-editorial-riviere.webp <- photo-1762505464446-c0760d740aee
+- /images/signature/signature-feature-emerald.webp <- photo-1758995115857-2de1eb6283d0
+- /images/signature/signature-inspiration.webp <- photo-1777126413571-8ec9bf884245
+- /images/signature/signature-viewing.webp <- photo-1769805222409-b493ba61703b
+- /images/silver/styling-cuff.webp <- photo-1763029513623-37d488cb97b1
+- /images/silver/styling-layer.webp <- photo-1737515024800-5275fe7ee929
+- /images/silver/styling-mix.webp <- photo-1617038220319-276d3cfab638
+- /images/silver/styling-stack.webp <- photo-1607703829739-c05b7beddf60
+- /images/traditional/traditional-kundan.webp <- photo-1688382654723-a7366006519b
+- /images/traditional/traditional-polki.webp <- photo-1751606615009-30f61ff1a510
+- /images/traditional/traditional-temple.webp <- photo-1570212773364-e30cd076539e
