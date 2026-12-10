@@ -20,7 +20,7 @@ const SPAN: Record<CollectionsBentoData["items"][number]["size"], string> = {
 /** Editorial bento grid of collections with varied tile sizes. */
 export default function CollectionsBento({ data }: CollectionsBentoProps) {
   return (
-    <section className="bg-ink-2 py-12 lg:py-16">
+    <section className="bg-ink-2 section-spacing">
       <Container>
         <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
           <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} align="left" className="mb-0 md:mb-0" />

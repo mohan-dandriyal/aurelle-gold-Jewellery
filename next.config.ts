@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 /**
  * Static export configuration — `next build` writes a fully static site to `out/`.
- * Images are pre-optimised WebP files in /public, so the runtime optimiser is disabled.
+ * WebP files are exported as static responses, so the runtime optimiser is disabled.
  */
 const nextConfig: NextConfig = {
   output: "export",

@@ -16,7 +16,7 @@ interface ProcessStepsProps {
 /** Craft/process storytelling in four layouts: cards, alternating, numbered and timeline. */
 export default function ProcessSteps({ data }: ProcessStepsProps) {
   return (
-    <section className={cn("py-12 lg:py-16", data.layout !== "alternating" && "bg-ink-2")}>
+    <section className={cn("section-spacing", data.layout !== "alternating" && "bg-ink-2")}>
       <Container>
         <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} />
         {data.layout === "cards" && <Cards data={data} />}

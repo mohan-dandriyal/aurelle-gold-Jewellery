@@ -32,7 +32,7 @@ const CORNERS = [
  */
 export default function CategoryGrid({ data }: CategoryGridProps) {
   return (
-    <section className="relative overflow-hidden py-12 lg:py-16">
+    <section className="relative overflow-hidden section-spacing">
       {/* Soft gold glow behind the grid */}
       <div
         aria-hidden="true"

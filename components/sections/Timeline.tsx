@@ -13,7 +13,7 @@ interface TimelineProps {
 /** Brand journey told in alternating chapters along a central gold line. */
 export default function Timeline({ data }: TimelineProps) {
   return (
-    <section className="bg-ink-2 py-12 lg:py-16">
+    <section className="bg-ink-2 section-spacing">
       <Container>
         <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} />
         <ol className="relative">

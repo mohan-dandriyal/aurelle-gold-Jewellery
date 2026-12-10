@@ -32,7 +32,7 @@ export default function JewelleryCard({ item, className, sizes = "(min-width: 10
         className={cn(
           "flex flex-1 flex-col p-5",
           overlay &&
-            "lg:absolute lg:inset-x-3 lg:bottom-3 lg:flex-none lg:rounded-md lg:border lg:border-gold/40 lg:bg-ink/85 lg:backdrop-blur-md lg:translate-y-6 lg:opacity-0 lg:transition-all lg:duration-500 lg:ease-out lg:group-hover:translate-y-0 lg:group-hover:opacity-100 lg:group-focus-within:translate-y-0 lg:group-focus-within:opacity-100 motion-reduce:lg:translate-y-0",
+            "lg:absolute lg:inset-x-3 lg:bottom-3 lg:flex-none lg:rounded-md lg:border lg:border-gold/40 lg:bg-ink lg:translate-y-6 lg:opacity-0 lg:transition-all lg:duration-500 lg:ease-out lg:group-hover:translate-y-0 lg:group-hover:opacity-100 lg:group-focus-within:translate-y-0 lg:group-focus-within:opacity-100 motion-reduce:lg:translate-y-0",
         )}
       >
         <p className="text-[0.68rem] uppercase tracking-[0.28em] text-gold-antique">

@@ -4,7 +4,7 @@ import type { PolicyContentData } from "@/types/template.type";
 
 export default function PolicyContent({ data }: { data: PolicyContentData }) {
   return (
-    <section className="bg-ink-2 py-12 lg:py-20">
+    <section className="bg-ink-2 section-spacing">
       <Container>
         <article className="card-frame mx-auto max-w-3xl rounded-2xl border-t-2 border-t-gold-antique p-6 sm:p-10 lg:p-12">
           <p className="font-editorial text-2xl leading-relaxed text-ivory">{data.description}</p>

@@ -25,7 +25,7 @@ export default function CollectionDirectory({ data }: CollectionDirectoryProps) 
   const items = active === "all" ? data.items : data.items.filter((i) => i.tags.includes(active));
 
   return (
-    <section className="py-12 lg:py-16">
+    <section className="section-spacing">
       <Container>
         <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} />
         <CollectionFilter options={data.filters} active={active} onChange={setActive} layoutId="collection-directory" className="mb-12" label="Filter collections" />

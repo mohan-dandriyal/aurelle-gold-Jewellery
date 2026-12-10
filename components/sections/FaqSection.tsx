@@ -16,7 +16,7 @@ interface FaqSectionProps {
 export default function FaqSection({ data }: FaqSectionProps) {
   if (data.layout === "split") {
     return (
-      <section className="py-12 lg:py-16">
+      <section className="section-spacing">
         <Container className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
           {data.image && (
             <div className="lg:sticky lg:top-28 lg:self-start">
@@ -42,7 +42,7 @@ export default function FaqSection({ data }: FaqSectionProps) {
   }
 
   return (
-    <section className="py-12 lg:py-16">
+    <section className="section-spacing">
       <Container>
         <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} />
         <AnimatedSection>

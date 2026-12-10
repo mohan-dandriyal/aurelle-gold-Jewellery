@@ -17,7 +17,7 @@ interface EditorialFeatureProps {
 /** One large featured image with three smaller editorial pieces. */
 export default function EditorialFeature({ data }: EditorialFeatureProps) {
   return (
-    <section className="py-12 lg:py-16">
+    <section className="section-spacing">
       <Container>
         <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} />
         <div className="grid gap-6 lg:grid-cols-12 lg:gap-8">

@@ -32,7 +32,7 @@ function Card({ item, index }: { item: LookbookItem; index: number }) {
 /** Horizontal scroll-snap lookbook with editorial captions. */
 export default function Lookbook({ data }: LookbookProps) {
   return (
-    <section className="overflow-hidden bg-ink-2 py-12 lg:py-16">
+    <section className="overflow-hidden bg-ink-2 section-spacing">
       <Container>
         <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} align="left" />
       </Container>

@@ -26,7 +26,7 @@ export default function ContactSection({ data }: ContactSectionProps) {
 
   if (data.layout === "compact") {
     return (
-      <section id="enquiry" className="scroll-mt-24 bg-ink-2 py-12 lg:py-16">
+      <section id="enquiry" className="scroll-mt-24 bg-ink-2 section-spacing">
         <Container className="grid gap-12 lg:grid-cols-2 lg:gap-16">
           <div>
             <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} align="left" />
@@ -48,7 +48,7 @@ export default function ContactSection({ data }: ContactSectionProps) {
   const { map } = contact;
   return (
     <>
-      <section id="enquiry" className="scroll-mt-24 border-y border-line/60 bg-ink-2 py-12 lg:py-20">
+      <section id="enquiry" className="scroll-mt-24 border-y border-line/60 bg-ink-2 section-spacing">
         <Container>
           <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} align="left" />
           <ContactInformation contact={contact} layout="cards" showHours={false} />
@@ -84,7 +84,7 @@ export default function ContactSection({ data }: ContactSectionProps) {
       </section>
 
       {data.showMap && (
-        <section aria-label="Showroom location" className="bg-ink py-12 lg:py-20">
+        <section aria-label="Showroom location" className="bg-ink section-spacing">
           <Container>
             <h2 className="mb-6 flex items-center gap-3 font-display text-3xl text-ivory sm:text-4xl">
               <MapPin className="h-6 w-6 text-gold" aria-hidden="true" /> Visit the showroom

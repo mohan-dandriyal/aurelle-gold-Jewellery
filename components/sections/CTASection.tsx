@@ -35,7 +35,7 @@ export default function CTASection({ data }: CTASectionProps) {
 
   if (data.layout === "image" && data.image) {
     return (
-      <section className="theme-emerald relative overflow-hidden bg-ink py-12 lg:py-16">
+      <section className="theme-emerald relative overflow-hidden bg-ink section-spacing">
         <Image src={data.image} alt={data.imageAlt ?? ""} fill sizes="100vw" className="object-cover" />
         <div className="absolute inset-0 bg-ink/80" />
         <div className="absolute inset-0 bg-gradient-to-b from-ink via-transparent to-ink" />
@@ -45,7 +45,7 @@ export default function CTASection({ data }: CTASectionProps) {
   }
 
   return (
-    <section className="py-12 lg:py-16">
+    <section className="section-spacing">
       <Container>
         <div className="theme-emerald relative overflow-hidden rounded-[2rem] bg-ink px-6 py-16 sm:px-12 lg:py-24">
           <div className="pointer-events-none absolute inset-0 opacity-40 [background:radial-gradient(60%_80%_at_85%_0%,rgb(220_188_120/0.35),transparent_65%),radial-gradient(50%_70%_at_0%_100%,rgb(220_188_120/0.18),transparent_70%)]" aria-hidden="true" />

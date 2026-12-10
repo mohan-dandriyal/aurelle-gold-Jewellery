@@ -12,7 +12,7 @@ interface MasonryGalleryProps {
 /** Masonry gallery section with optional filter tabs and lightbox. */
 export default function MasonryGallery({ data }: MasonryGalleryProps) {
   return (
-    <section className="py-12 lg:py-16">
+    <section className="section-spacing">
       <Container>
         <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} />
         <ImageGallery images={data.images} filters={data.filters} />

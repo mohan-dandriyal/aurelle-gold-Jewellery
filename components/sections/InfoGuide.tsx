@@ -14,7 +14,7 @@ interface InfoGuideProps {
 /** Educational guides — 4Cs cards, size tables, material info, selection steps, care by metal. */
 export default function InfoGuide({ data }: InfoGuideProps) {
   return (
-    <section className={cn("py-12 lg:py-16", (data.layout === "cards" || data.layout === "table") && "bg-ink-2")}>
+    <section className={cn("section-spacing", (data.layout === "cards" || data.layout === "table") && "bg-ink-2")}>
       <Container>
         <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} />
         {data.layout === "cards" && <CardsLayout data={data} />}

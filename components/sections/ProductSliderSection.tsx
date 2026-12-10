@@ -16,7 +16,7 @@ export default function ProductSliderSection({ data }: ProductSliderSectionProps
     slug, name, typeLabel, collectionLabel, image, imageAlt, tags,
   }));
   return (
-    <section className="overflow-hidden py-12 lg:py-16">
+    <section className="overflow-hidden section-spacing">
       <Container>
         <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} align="left" />
         <ProductSlider items={items} cardVariant="overlay" />

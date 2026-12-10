@@ -19,7 +19,7 @@ export default function FeatureBlocks({ data }: FeatureBlocksProps) {
 
   if (data.layout === "split") {
     return (
-      <section className="py-12 lg:py-16">
+      <section className="section-spacing">
         <Container className="grid items-center gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
           {data.image && (
             <ImageReveal className="aspect-[5/6] rounded-lg border border-line/70">
@@ -45,7 +45,7 @@ export default function FeatureBlocks({ data }: FeatureBlocksProps) {
 
   if (data.layout === "list") {
     return (
-      <section className={cn("py-12 lg:py-16", avoid ? "bg-burgundy/20" : "bg-ink-2")}>
+      <section className={cn("section-spacing", avoid ? "bg-burgundy/20" : "bg-ink-2")}>
         <Container className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <div>
             <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} align="left" className="lg:sticky lg:top-32" />
@@ -71,7 +71,7 @@ export default function FeatureBlocks({ data }: FeatureBlocksProps) {
 
   if (data.layout === "compact") {
     return (
-      <section className="py-12 lg:py-16">
+      <section className="section-spacing">
         <Container>
           <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} />
           <StaggerGroup className="grid divide-y divide-line/60 border-y border-line/60 md:grid-cols-3 md:divide-x md:divide-y-0">
@@ -89,7 +89,7 @@ export default function FeatureBlocks({ data }: FeatureBlocksProps) {
   }
 
   return (
-    <section className="relative py-12 lg:py-16">
+    <section className="relative section-spacing">
       <Container>
         <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} />
         <StaggerGroup className="grid gap-px overflow-hidden rounded-xl border border-line/70 bg-line/60 sm:grid-cols-2 lg:grid-cols-3">

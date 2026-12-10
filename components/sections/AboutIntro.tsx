@@ -15,7 +15,7 @@ interface AboutIntroProps {
 /** Asymmetrical two-column story block with overlapping imagery. */
 export default function AboutIntro({ data }: AboutIntroProps) {
   return (
-    <section className="relative overflow-hidden py-12 lg:py-16">
+    <section className="relative overflow-hidden section-spacing">
       <Container className={cn("grid items-center gap-14 lg:grid-cols-12 lg:gap-10")}>
         <div className={cn("relative lg:col-span-6", data.reverse && "lg:order-2 lg:col-start-7")}>
           <div className={cn("relative w-[86%]", data.reverse && "ml-auto")}>

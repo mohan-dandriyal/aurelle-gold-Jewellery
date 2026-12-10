@@ -127,8 +127,8 @@ export default function HeroSlider({ data, heading }: HeroSliderProps) {
               <motion.div
                 key={slide.id}
                 className="absolute inset-0"
-                initial={{ opacity: 0, scale: 1.04 }}
-                animate={{ opacity: 1, scale: 1 }}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.7, ease }}
               >

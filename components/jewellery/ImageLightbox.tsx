@@ -49,7 +49,7 @@ export default function ImageLightbox({ images, index, onClose, onChange }: Imag
           role="dialog"
           aria-modal="true"
           aria-label="Image preview"
-          className="theme-dark fixed inset-0 z-[90] flex items-center justify-center bg-black/92 p-4 backdrop-blur-md sm:p-10"
+          className="theme-dark fixed inset-0 z-[90] flex items-center justify-center bg-black/95 p-4 sm:p-10"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}

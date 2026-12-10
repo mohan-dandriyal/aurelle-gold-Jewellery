@@ -15,7 +15,7 @@ interface PhilosophyProps {
 export default function Philosophy({ data }: PhilosophyProps) {
   if (data.layout === "quote") {
     return (
-      <section className="relative overflow-hidden py-12 lg:py-16">
+      <section className="relative overflow-hidden section-spacing">
         {data.image && <Image src={data.image.src} alt="" fill sizes="100vw" className="object-cover opacity-40" />}
         <div className="absolute inset-0 bg-gradient-to-b from-ink via-ink/60 to-ink" />
         <Container className="relative text-center">
@@ -37,7 +37,7 @@ export default function Philosophy({ data }: PhilosophyProps) {
 
   if (data.layout === "split") {
     return (
-      <section className="py-12 lg:py-16">
+      <section className="section-spacing">
         <Container className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
           {data.image && (
             <ImageReveal className="aspect-[5/6] rounded-lg border border-line/70" direction="left">
@@ -57,7 +57,7 @@ export default function Philosophy({ data }: PhilosophyProps) {
   }
 
   return (
-    <section className="bg-ink-2 py-12 lg:py-16">
+    <section className="bg-ink-2 section-spacing">
       <Container className="grid items-center gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:gap-16">
         <div>
           <SectionHeader subtitle={data.subtitle} title={data.title} align="left" />

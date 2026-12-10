@@ -60,7 +60,7 @@ export default function ProductImageGallery({ images, name, zoomHint }: ProductI
               />
             </motion.div>
           </AnimatePresence>
-          <span className="theme-dark pointer-events-none absolute bottom-3 right-3 flex items-center gap-2 rounded-full bg-ink/75 px-3 py-1.5 text-[0.7rem] uppercase tracking-[0.18em] text-gold-light backdrop-blur">
+          <span className="theme-dark pointer-events-none absolute bottom-3 right-3 flex items-center gap-2 rounded-full bg-ink/90 px-3 py-1.5 text-[0.7rem] uppercase tracking-[0.18em] text-gold-light">
             <Expand className="h-3.5 w-3.5" aria-hidden="true" />
             <span className="hidden sm:inline">{zoomHint}</span>
           </span>

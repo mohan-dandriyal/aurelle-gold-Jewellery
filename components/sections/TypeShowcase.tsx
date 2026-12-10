@@ -26,7 +26,7 @@ export default function TypeShowcase({ data }: TypeShowcaseProps) {
   }));
 
   return (
-    <section className={cn("py-12 lg:py-16", data.layout === "cards" && "bg-ink-2")}>
+    <section className={cn("section-spacing", data.layout === "cards" && "bg-ink-2")}>
       <Container>
         <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} />
         {data.layout === "tabs" && (

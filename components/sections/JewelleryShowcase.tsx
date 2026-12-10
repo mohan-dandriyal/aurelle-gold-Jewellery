@@ -14,7 +14,7 @@ export default function JewelleryShowcase({ data }: JewelleryShowcaseProps) {
     slug, name, typeLabel, collectionLabel, image, imageAlt, tags,
   }));
   return (
-    <section className="py-12 lg:py-16">
+    <section className="section-spacing">
       <Container>
         <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} />
         <JewelleryGrid items={items} filters={data.filters} searchable={data.searchable} columns={data.columns} layout={data.layout} limit={data.limit} />

@@ -11,7 +11,7 @@ export default function Testimonials({ data }: { data: TestimonialsData }) {
   const items = common.testimonials.slice(0, data.limit);
 
   return (
-    <section className="bg-ink-2 py-12 lg:py-20">
+    <section className="bg-ink-2 section-spacing">
       <Container>
         <SectionHeader subtitle={data.subtitle} title={data.title} description={data.description} />
         {data.notice && <p className="-mt-5 mb-8 text-center text-sm text-muted">{data.notice}</p>}
