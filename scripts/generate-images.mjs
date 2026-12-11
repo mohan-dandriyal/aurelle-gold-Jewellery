@@ -1,7 +1,7 @@
 /**
  * Aurélle Jewels — interim art-plate renderer.
  *
- * Reads assets/images/image-manifest.json and renders every listed image as a
+ * Reads public/assets/images/image-manifest.json and renders every listed image as a
  * stylised SVG composition (velvet / marble / silk backgrounds, metal gradients,
  * faceted stones), encoded to WebP at the exact path and size the site expects.
  *
@@ -15,7 +15,7 @@ import { dirname, join } from "node:path";
 import sharp from "sharp";
 
 const ROOT = process.cwd();
-const manifest = JSON.parse(readFileSync(join(ROOT, "assets/images/image-manifest.json"), "utf8"));
+const manifest = JSON.parse(readFileSync(join(ROOT, "public/assets/images/image-manifest.json"), "utf8"));
 const FORCE = process.argv.includes("--force");
 const ONLY = process.argv.find((a) => a.startsWith("--only="))?.slice(7);
 
@@ -754,14 +754,15 @@ function render(entry) {
 }
 
 /* ───────────── run ───────────── */
-const queue = manifest.images.filter((e) => (!ONLY || e.path.includes(ONLY)) && (FORCE || !existsSync(join(ROOT, "assets", e.path))));
+const imageFile = (entry) => join(ROOT, entry.storage === "source" ? "source" : "public", entry.path);
+const queue = manifest.images.filter((e) => (!ONLY || e.path.includes(ONLY)) && (FORCE || !existsSync(imageFile(e))));
 console.log(`Rendering ${queue.length} of ${manifest.images.length} images…`);
 let done = 0;
 const CONCURRENCY = 4;
 async function worker() {
   while (queue.length) {
     const entry = queue.shift();
-    const out = join(ROOT, "assets", entry.path);
+    const out = imageFile(entry);
     mkdirSync(dirname(out), { recursive: true });
     try {
       await sharp(Buffer.from(render(entry)), { density: 72 })

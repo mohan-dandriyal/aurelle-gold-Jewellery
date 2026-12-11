@@ -1,11 +1,11 @@
 # Aurélle Jewels — Image Asset Manifest
 
-**427 images** in the WebP manifest. The current file dimensions and full asset list are recorded in `assets/images/image-manifest.json`.
+**427 images** in the WebP manifest. The current file dimensions and full asset list are recorded in `public/assets/images/image-manifest.json`.
 
 
 ## Source image recommendations
 
-The dimensions below are recommendations. The site exports the WebP files from `assets/images/` at their recorded dimensions.
+The dimensions below are recommendations. The site exports the WebP files from `public/assets/images/` at their recorded dimensions.
 
 | Usage | Size |
 |---|---|
@@ -24,7 +24,7 @@ The dimensions below are recommendations. The site exports the WebP files from `
 
 Every prompt ends with: *Photorealistic luxury jewellery photography, macro detailing, realistic gemstones, accurate metal textures, cinematic studio lighting, subtle golden reflections, elegant composition, premium editorial quality. No text, no watermark, no logo, no graphics.*
 
-## /images/about/ (16)
+## /assets/images/about/ (16)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -45,7 +45,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `story-sketchbook.webp` | 1200×900 | Open sketchbook with jewellery drawings and a gold pendant. warm ivory silk with soft shadow, low-key lighting. |
 | `why-gift-box.webp` | 1000×1200 | Aurélle signature jewellery box with emerald pendant on emerald velvet. deep emerald velvet background with soft folds. |
 
-## /images/bangles/ (30)
+## /assets/images/bangles/ (30)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -80,7 +80,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `shringar-bridal-kadas-4.webp` | 1200×1200 | Shringar Bridal Kadas, styled on velvet with soft shadow. deep black background with soft warm rim light. |
 | `shringar-bridal-kadas.webp` | 1000×1000 | Shringar Bridal Kadas: a pair of broad bridal kadas with ruby-red accents, crafted in yellow gold with rubies and diamonds. rich burgundy velvet background with soft folds. |
 
-## /images/banners/ (37)
+## /assets/images/banners/ (37)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -122,7 +122,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `cta-platinum.webp` | 1920×650 | Platinum jewellery on dark silk. dark champagne silk drape with gentle highlights. |
 | `cta-rings.webp` | 1920×650 | Rings arranged on burgundy velvet. rich burgundy velvet background with soft folds. |
 
-## /images/bracelets/ (32)
+## /assets/images/bracelets/ (32)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -159,7 +159,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `styling-stack.webp` | 1000×1200 | Wrist with stacked gold bracelets and bangles. dark Nero Marquina marble surface with fine gold veining. |
 | `styling-watch.webp` | 1000×1200 | Gold chain bracelet styled beside a watch. deep black background with soft warm rim light. |
 
-## /images/bridal/ (11)
+## /assets/images/bridal/ (11)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -175,7 +175,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `styling-reception.webp` | 1000×1200 | Bride in an evening gown wearing diamonds. deep black background with soft warm rim light. |
 | `styling-wedding.webp` | 1000×1200 | Bride in red wearing a full gold and ruby set. rich burgundy velvet background with soft folds. |
 
-## /images/care/ (6)
+## /assets/images/care/ (6)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -186,7 +186,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `care-silver.webp` | 800×1000 | Silver necklace on marble. dark Nero Marquina marble surface with fine gold veining. |
 | `care-storage.webp` | 1000×1200 | Velvet jewellery box with separate compartments for rings and earrings. rich burgundy velvet background with soft folds. |
 
-## /images/collections/ (34)
+## /assets/images/collections/ (34)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -225,14 +225,14 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `mega-pendants.webp` | 600×750 | Aurélle pendants on burgundy velvet. rich burgundy velvet background with soft folds. |
 | `mega-rings.webp` | 600×750 | Aurélle rings on burgundy velvet. rich burgundy velvet background with soft folds. |
 
-## /images/contact/ (2)
+## /assets/images/contact/ (2)
 
 | File | Size | Prompt |
 |---|---|---|
 | `showroom-interior.webp` | 1200×900 | Luxury jewellery showroom interior with warm lighting, velvet seating and glass display cases. luxury jewellery showroom interior with warm lighting. |
 | `showroom-lounge.webp` | 1200×900 | Private showroom lounge with velvet chairs and a jewellery display table. luxury jewellery showroom interior with warm lighting. |
 
-## /images/contemporary/ (9)
+## /assets/images/contemporary/ (9)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -246,7 +246,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `lookbook-studio.webp` | 1000×1200 | Layered silver necklaces worn with a linen shirt. dark Nero Marquina marble surface with fine gold veining. |
 | `lookbook-weekend.webp` | 1000×1200 | Model wearing gold hoops and stacked rings. dark champagne silk drape with gentle highlights. |
 
-## /images/craftsmanship/ (14)
+## /assets/images/craftsmanship/ (14)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -265,7 +265,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `process-shaping.webp` | 1200×800 | Jeweller sawing gold sheet with a piercing saw. deep black background with soft warm rim light. |
 | `process-sketching.webp` | 1200×800 | Gouache jewellery sketch with pencils and a loupe. warm ivory silk with soft shadow, low-key lighting. |
 
-## /images/diamond/ (4)
+## /assets/images/diamond/ (4)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -274,7 +274,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `diamond-intro-main.webp` | 1200×900 | Diamond rivière necklace on champagne silk. dark champagne silk drape with gentle highlights. |
 | `diamond-signature-feature.webp` | 1200×900 | Diamond tennis bracelet draped over black velvet. deep black background with soft warm rim light. |
 
-## /images/earrings/ (40)
+## /assets/images/earrings/ (40)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -319,7 +319,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `solene-diamond-studs-4.webp` | 1200×1200 | Solene Diamond Studs, styled on velvet with soft shadow. rich burgundy velvet background with soft folds. |
 | `solene-diamond-studs.webp` | 1000×1000 | Solene Diamond Studs: round brilliant studs in a four-claw martini setting, crafted in yellow gold with diamonds. deep black background with soft warm rim light. |
 
-## /images/engagement/ (7)
+## /assets/images/engagement/ (7)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -331,7 +331,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `proposal-sunset.webp` | 1000×1200 | Open ring box held up against a golden sunset. dark champagne silk drape with gentle highlights. |
 | `proposal-together.webp` | 1000×1200 | Couple's hands wearing matching bands. deep black background with soft warm rim light. |
 
-## /images/gallery/ (40)
+## /assets/images/gallery/ (40)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -376,7 +376,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `signature-gallery-5.webp` | 1000×1200 | Emerald halo pendant. deep emerald velvet background with soft folds. |
 | `signature-gallery-6.webp` | 1000×1200 | Polki bangles on burgundy. rich burgundy velvet background with soft folds. |
 
-## /images/gold/ (6)
+## /assets/images/gold/ (6)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -387,7 +387,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `gold-necklaces.webp` | 800×1000 | Gold temple haar on burgundy velvet. rich burgundy velvet background with soft folds. |
 | `gold-rings.webp` | 800×1000 | Twisted gold band ring on marble. dark Nero Marquina marble surface with fine gold veining. |
 
-## /images/hero/ (4)
+## /assets/images/hero/ (4)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -396,7 +396,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `hero-heritage-polki.webp` | 960×1200 | Polki necklace with pearl fringe and matching earrings on burgundy fabric. |
 | `hero-signature-emerald.webp` | 960×1200 | Emerald and diamond necklace on a green display. |
 
-## /images/necklaces/ (44)
+## /assets/images/necklaces/ (44)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -445,7 +445,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `zoya-polki-choker-4.webp` | 1200×1200 | Zoya Polki Choker, styled on velvet with soft shadow. deep black background with soft warm rim light. |
 | `zoya-polki-choker.webp` | 1000×1000 | Zoya Polki Choker: a close-fitting choker set with polki-style uncut stones, crafted in yellow gold with uncut polki-style diamonds. deep emerald velvet background with soft folds. |
 
-## /images/pendants/ (34)
+## /assets/images/pendants/ (34)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -484,7 +484,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `verde-emerald-pendant-4.webp` | 1200×1200 | Verde Emerald Pendant, styled on velvet with soft shadow. deep black background with soft warm rim light. |
 | `verde-emerald-pendant.webp` | 1000×1000 | Verde Emerald Pendant: an oval emerald-green stone in a platinum halo, crafted in platinum with emeralds and diamonds. deep emerald velvet background with soft folds. |
 
-## /images/platinum/ (3)
+## /assets/images/platinum/ (3)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -492,7 +492,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `platinum-intro-main.webp` | 1200×900 | Platinum diamond bracelet on silk. dark champagne silk drape with gentle highlights. |
 | `platinum-material.webp` | 1000×1200 | Macro of a platinum six-claw setting. deep black background with soft warm rim light. |
 
-## /images/rings/ (39)
+## /assets/images/rings/ (39)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -536,7 +536,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `verdana-emerald-ring-4.webp` | 1200×1200 | Verdana Emerald Ring, styled on velvet with soft shadow. deep black background with soft warm rim light. |
 | `verdana-emerald-ring.webp` | 1000×1000 | Verdana Emerald Ring: an emerald-cut green stone flanked by tapered baguettes, crafted in yellow gold with emeralds and diamonds. deep emerald velvet background with soft folds. |
 
-## /images/signature/ (4)
+## /assets/images/signature/ (4)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -545,7 +545,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `signature-inspiration.webp` | 1000×1200 | Designer's mood board with palace arch sketches, emerald stones and gold foil. warm ivory silk with soft shadow, low-key lighting. |
 | `signature-viewing.webp` | 1200×900 | Emerald pendant presented on a black velvet tray in a private viewing room. deep black background with soft warm rim light. |
 
-## /images/silver/ (4)
+## /assets/images/silver/ (4)
 
 | File | Size | Prompt |
 |---|---|---|
@@ -554,7 +554,7 @@ Every prompt ends with: *Photorealistic luxury jewellery photography, macro deta
 | `styling-mix.webp` | 1000×1200 | Pearl silver earrings with ivory silk. warm ivory silk with soft shadow, low-key lighting. |
 | `styling-stack.webp` | 1000×1200 | Hand wearing stacked silver rings on silk. dark champagne silk drape with gentle highlights. |
 
-## /images/traditional/ (3)
+## /assets/images/traditional/ (3)
 
 | File | Size | Prompt |
 |---|---|---|

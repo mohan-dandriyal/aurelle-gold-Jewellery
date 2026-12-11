@@ -4,7 +4,7 @@ A premium, fully static, multi-page fine-jewellery showcase built with **Next.js
 
 It is an enquiry-based showcase, not a shop: there is no cart, checkout, login or database. Every enquiry goes to WhatsApp or email.
 
-> **Images:** The site uses full-resolution WebP photography and generated artwork from `assets/images/`. See [photo credits](assets/images/PHOTO_CREDITS.md) and the [image manifest](IMAGE_MANIFEST.md).
+> **Images:** The site uses full-resolution WebP photography and generated artwork from `public/assets/images/`. See [photo credits](public/assets/images/PHOTO_CREDITS.md) and the [image manifest](IMAGE_MANIFEST.md).
 >
 > **Contact details are demo values.** Edit `common.contact` in `data/template.json` before launch.
 
@@ -59,7 +59,7 @@ Requires Node.js 20.19+ or 22.13+.
 
 ## Project structure
 
-Jewellery photos are stored in `assets/images/` and exported to `out/images/` at build time. The `public/` folder holds the logos and font notes.
+Jewellery photos are stored in `public/assets/images/` and `source/assets/images/`. The manifest marks files stored under `source` with `"storage": "source"`. Next.js exports images from both folders to `out/assets/images/` at their existing URLs. This keeps the source `public` folder within 5 MB without re-encoding the photos.
 
 ```text
 ├── public/
@@ -169,7 +169,7 @@ All animation uses **Motion** (`motion/react`). GSAP is not used. It includes he
 
 ## Replacing images with photography
 
-1. Open `IMAGE_MANIFEST.md` (or `assets/images/image-manifest.json`).
+1. Open `IMAGE_MANIFEST.md` (or `public/assets/images/image-manifest.json`).
 2. Generate or license a photo per entry using its prompt, at the listed size.
 3. Export as WebP (quality 80–85) and overwrite the file at the same path.
 4. Run `npm run images:verify`, then `npm run build`.

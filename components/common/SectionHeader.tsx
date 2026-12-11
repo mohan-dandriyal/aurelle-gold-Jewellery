@@ -26,7 +26,7 @@ export default function SectionHeader({ subtitle, title, description, align = "c
       <RevealHeading as={as} text={title} className="text-4xl text-ivory sm:text-5xl lg:text-[3.4rem]" />
       {description && (
         <AnimatedSection delay={0.15} y={16}>
-          <p className="mt-3 text-base text-muted md:text-lg">{description}</p>
+          <p className="mt-2 text-base text-muted md:text-lg">{description}</p>
         </AnimatedSection>
       )}
     </div>
